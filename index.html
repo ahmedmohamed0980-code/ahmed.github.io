@@ -4,11 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>أحمد محمد | محاسب - Ahmed Mohamed | Accountant</title>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- تم إصلاح رابط الخط -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
             --bg-color: #f4f6f9;
-            --primary-color: #3b597b; /* كحلي هادئ نفس السيرة الذاتية */
+            --primary-color: #3b597b;
             --secondary-color: #4a5568;
             --accent-color: #5a7b9c;
             --text-main: #2d3748;
@@ -25,7 +26,6 @@
             line-height: 1.6;
         }
 
-        /* الهيدر */
         header {
             background-color: var(--primary-color);
             color: white;
@@ -50,7 +50,6 @@
 
         .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; display: grid; gap: 30px; }
 
-        /* الكروت والبنود */
         .section-card {
             background: var(--card-bg); border-radius: 12px; padding: 30px;
             box-shadow: 0 4px 6px rgba(0,0,0,0.02);
@@ -64,12 +63,10 @@
             display: flex; align-items: center; gap: 10px; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px;
         }
 
-        /* البيانات الشخصية */
         .grid-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; }
         .info-item { background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid #edf2f7; }
         .info-item strong { color: var(--primary-color); display: block; margin-bottom: 4px; }
 
-        /* الخبرات والتعليم */
         .job-block { margin-bottom: 25px; }
         .job-block:last-child { margin-bottom: 0; }
         .job-title { font-weight: 700; color: var(--primary-color); font-size: 1.2rem; }
@@ -80,17 +77,14 @@
         html[dir="ltr"] ul { padding-left: 20px; padding-right: 0; }
         li { margin-bottom: 6px; color: var(--text-main); font-size: 0.95rem; }
 
-        /* الكورسات */
         .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
         .course-card { background: #f8fafc; border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; }
         .course-name { font-weight: 700; color: var(--primary-color); }
         .course-meta { font-size: 0.9rem; color: var(--text-muted); margin-top: 4px; }
 
-        /* المهارات */
         .tags-container { display: flex; flex-wrap: wrap; gap: 10px; }
         .tag { background: #f1f5f9; color: var(--secondary-color); padding: 6px 14px; border-radius: 20px; font-size: 0.9rem; font-weight: 600; }
 
-        /* الفوتر */
         footer {
             background-color: var(--primary-color); color: #e2e8f0;
             padding: 30px 20px; text-align: center; margin-top: 60px;
@@ -103,9 +97,10 @@
     <header>
         <button class="lang-btn" onclick="toggleLanguage()">English</button>
         <div class="header-content">
-            <h1 id="name">أحمد محمد</h1>
-            <p class="subtitle" id="title">محاسب مالى</p>
-        </header>
+            <h1 id="name">أحمد محمد ماهر منير سعد الدين علي</h1>
+            <p class="subtitle" id="title">محاسب</p>
+        </div>
+    </header>
 
     <div class="container">
         
@@ -115,7 +110,11 @@
             <div class="grid-layout">
                 <div class="info-item">
                     <strong id="lbl-email">البريد الإلكتروني</strong>
-                    <span>ahmedmohamed0980@gmail.com</span>
+                    <span id="email-value">Ahmedmohamed0980@gmail.com</span>
+                </div>
+                <div class="info-item">
+                    <strong id="lbl-email2">البريد البديل</strong>
+                    <span id="email2-value">Ahmedmahercpa@gmail.com</span>
                 </div>
                 <div class="info-item">
                     <strong id="lbl-phone">الهاتف</strong>
@@ -135,16 +134,17 @@
         <!-- الملخص المهني -->
         <div class="section-card">
             <h2 id="sec-profile">👤 الملخص المهني</h2>
-            <p id="txt-profile">أبحث عن فرصة عمل جديدة تتناسب مع كفاءاتي وقدراتي ومهاراتي وتعليمي وخبرتي. أمتلك مهارات ممتازة في المحاسبة والإدارة، مع خبرة في إدارة النقدية، والتعامل مع العملاء وضغوط العمل العالية والالتزام بالمواعيد النهائية الصارمة.</p>
+            <p id="txt-profile">محاسب متمرس بخبرة تزيد عن 5 سنوات في المجال المالي والمحاسبي، متخصص في إدارة الحسابات المدينة والدائنة، إعداد التسويات البنكية والجرد الشهري، وإدارة عقود الإيجار بجميع أنواعها. أمتلك خبرة قوية في التعامل مع أنظمة ERP المتقدمة مثل Odoo وبرامج إدارة العقارات، والقدرة على العمل تحت ضغط وتحقيق المواعيد النهائية بدقة وكفاءة.</p>
         </div>
 
         <!-- الخبرة العملية -->
         <div class="section-card">
             <h2 id="sec-experience">💼 الخبرة العملية</h2>
             
+            <!-- الخبرة الأولى (الحالية) -->
             <div class="job-block">
                 <div class="job-title" id="job1-title">محاسب عام</div>
-                <div class="job-company">ROADCO Transport LLC - Abu Dhabi</div>
+                <div class="job-company">ROADCO Transport LLC - أبوظبي</div>
                 <div class="job-date" id="job1-date">نوفمبر 2022 - الحالي</div>
                 <ul id="job1-details">
                     <li>ترحيل المعاملات المالية إلى الميزانية العمومية وميزان المراجعة وقائمة التدفقات النقدية وقائمة الدخل.</li>
@@ -154,14 +154,16 @@
                 </ul>
             </div>
 
+            <!-- الخبرة الثانية (السابقة - تم تحديث مهامها بناءً على طلبك) -->
             <div class="job-block" style="margin-top: 20px;">
                 <div class="job-title" id="job2-title">محاسب</div>
-                <div class="job-company">Emirates Line International Real Estate - Abu Dhabi</div>
+                <div class="job-company">شركة خط الإمارات الدولية لإدارة العقارات - أبوظبي</div>
                 <div class="job-date" id="job2-date">يناير 2019 - سبتمبر 2022</div>
                 <ul id="job2-details">
-                    <li>إدارة كافة المعاملات المالية، وتقييد المدين والدائن، وإنتاج القوائم المالية المعتمدة.</li>
-                    <li>مراقبة وتعويض صندوق النقدية الاحتياطي (Petty Cash) شهرياً.</li>
-                    <li>إيداع رواتب العمال والموظفين في نظام حماية الأجور (WPS) عبر شركات الصرافة.</li>
+                    <li>إدارة جميع الحسابات من مدين ودائن بشكل كامل.</li>
+                    <li>عمل كشف تسويات بنكية وجرد شهري للمخزون والأصول.</li>
+                    <li>إدارة عقود الإيجار بجميع أنواعها (سكني، تجاري، صناعي) ومتابعة تحصيل الإيجارات.</li>
+                    <li>مراقبة وتعويض صندوق النقدية الاحتياطي (Petty Cash) وإيداع رواتب العمال عبر نظام حماية الأجور (WPS).</li>
                     <li>العمل على برنامج Falcon Pro المخصص لإدارة العقارات والمجمعات.</li>
                 </ul>
             </div>
@@ -197,7 +199,7 @@
         <div class="section-card">
             <h2 id="sec-skills">⚡ المهارات الشخصية والمهنية</h2>
             <div class="tags-container" id="skills-container">
-                <!-- سيتم ملؤها عبر المترجم التلقائي بالتناوب -->
+                <!-- سيتم ملؤها عبر الجافا سكريبت -->
             </div>
         </div>
 
@@ -208,9 +210,172 @@
     </footer>
 
     <script>
+        // --------------------------------------------------------------
+        // البيانات الكاملة (عربي - إنجليزي) مع التحديثات الجديدة
+        // --------------------------------------------------------------
         const data = {
             ar: {
-                name: "أحمد محمد", title: "محاسب مالى",
+                name: "أحمد محمد ماهر منير سعد الدين علي",
+                title: "محاسب",
                 secPersonal: "🆔 البيانات الشخصية والاتصال",
-                lblEmail: "البريد الإلكتروني", lblPhone: "الهاتف", lblPhone2: "الهاتف البديل", lblBirth: "تاريخ الميلاد",
+                lblEmail: "البريد الإلكتروني",
+                lblEmail2: "البريد البديل",
+                lblPhone: "الهاتف",
+                lblPhone2: "الهاتف البديل",
+                lblBirth: "تاريخ الميلاد",
                 secProfile: "👤 الملخص المهني",
+                txtProfile: "محاسب متمرس بخبرة تزيد عن 5 سنوات في المجال المالي والمحاسبي، متخصص في إدارة الحسابات المدينة والدائنة، إعداد التسويات البنكية والجرد الشهري، وإدارة عقود الإيجار بجميع أنواعها. أمتلك خبرة قوية في التعامل مع أنظمة ERP المتقدمة مثل Odoo وبرامج إدارة العقارات، والقدرة على العمل تحت ضغط وتحقيق المواعيد النهائية بدقة وكفاءة.",
+                secExperience: "💼 الخبرة العملية",
+                job1Title: "محاسب عام",
+                job1Date: "نوفمبر 2022 - الحالي",
+                job1Details: [
+                    "ترحيل المعاملات المالية إلى الميزانية العمومية وميزان المراجعة وقائمة التدفقات النقدية وقائمة الدخل.",
+                    "إصدار الفواتير للعملاء ومتابعة الحسابات المدينة.",
+                    "إعداد تقارير الأرباح والخسائر الشاملة للشاحنات شهرياً وتتبع حركة الوقود والديزل ونظام GPS.",
+                    "العمل على نظام Odoo 16 ERP المتقدم لإدارة العمليات المالية واللوجستية."
+                ],
+                job2Title: "محاسب",
+                job2Date: "يناير 2019 - سبتمبر 2022",
+                job2Details: [
+                    "إدارة جميع الحسابات من مدين ودائن بشكل كامل.",
+                    "عمل كشف تسويات بنكية وجرد شهري للمخزون والأصول.",
+                    "إدارة عقود الإيجار بجميع أنواعها (سكني، تجاري، صناعي) ومتابعة تحصيل الإيجارات.",
+                    "مراقبة وتعويض صندوق النقدية الاحتياطي (Petty Cash) وإيداع رواتب العمال عبر نظام حماية الأجور (WPS).",
+                    "العمل على برنامج Falcon Pro المخصص لإدارة العقارات والمجمعات."
+                ],
+                secEducation: "🎓 التعليم والأكاديميا",
+                eduTitle: "بكالوريوس في المحاسبة",
+                eduSchool: "المعهد العالي للإدارة والحاسب الآلي - كلية التجارة",
+                eduDate: "سنة التخرج: 2018",
+                eduGrade: "التقدير العام: جيد جداً (82%)",
+                secCourses: "📜 الكورسات والشهادات المهنية",
+                c1Title: "الشهادة الدولية في التقارير المالية (ACCA)",
+                c2Title: "إدارة الأعمال المالية والمحاسبة (IBMI)",
+                secSkills: "⚡ المهارات الشخصية والمهنية",
+                skills: ["محاسبة مالية", "إدارة نقدية", "تسويات بنكية", "جرد المخزون", "عقود الإيجار", "Odoo ERP", "Falcon Pro", "Excel متقدم", "نظام WPS", "إعداد القوائم المالية"]
+            },
+            en: {
+                name: "Ahmed Mohamed Maher Monir",
+                title: "Accountant",
+                secPersonal: "🆔 Personal & Contact Info",
+                lblEmail: "Email",
+                lblEmail2: "Alternative Email",
+                lblPhone: "Phone",
+                lblPhone2: "Alt. Phone",
+                lblBirth: "Date of Birth",
+                secProfile: "👤 Professional Summary",
+                txtProfile: "An experienced accountant with over 5 years of expertise in financial and accounting operations, specializing in managing accounts receivable/payable, preparing bank reconciliations and monthly inventory, and handling all types of lease contracts. Proficient in advanced ERP systems like Odoo and real estate management software, with a strong ability to work under pressure and meet tight deadlines with accuracy and efficiency.",
+                secExperience: "💼 Work Experience",
+                job1Title: "General Accountant",
+                job1Date: "November 2022 - Present",
+                job1Details: [
+                    "Posting financial transactions to balance sheet, trial balance, cash flow statement, and income statement.",
+                    "Issuing invoices to clients and following up on accounts receivable.",
+                    "Preparing comprehensive monthly profit & loss reports for trucks and tracking fuel/diesel consumption using GPS systems.",
+                    "Working on the advanced Odoo 16 ERP system for financial and logistical operations."
+                ],
+                job2Title: "Accountant",
+                job2Date: "January 2019 - September 2022",
+                job2Details: [
+                    "Full management of all accounts (debit and credit) and general ledger entries.",
+                    "Preparing monthly bank reconciliations and physical inventory count.",
+                    "Managing all types of lease contracts (residential, commercial, industrial) and following up on rent collections.",
+                    "Monitoring and replenishing the petty cash fund and processing workers' salaries via the WPS system.",
+                    "Working on Falcon Pro software specialized in real estate and compound management."
+                ],
+                secEducation: "🎓 Education",
+                eduTitle: "Bachelor's Degree in Accounting",
+                eduSchool: "Higher Institute of Management & Computers - Faculty of Commerce",
+                eduDate: "Graduation Year: 2018",
+                eduGrade: "Overall Grade: Very Good (82%)",
+                secCourses: "📜 Professional Certificates",
+                c1Title: "International Certificate in Financial Reporting (ACCA)",
+                c2Title: "Business Finance & Accounting Management (IBMI)",
+                secSkills: "⚡ Professional Skills",
+                skills: ["Financial Accounting", "Cash Management", "Bank Reconciliation", "Inventory Counting", "Lease Contracts", "Odoo ERP", "Falcon Pro", "Advanced Excel", "WPS System", "Financial Reporting"]
+            }
+        };
+
+        // المتغير العام لتحديد اللغة الحالية
+        let currentLang = 'ar';
+
+        // دالة التبديل بين اللغات (الزر يناديها)
+        function toggleLanguage() {
+            const newLang = (currentLang === 'ar') ? 'en' : 'ar';
+            currentLang = newLang;
+            applyLanguage(newLang);
+        }
+
+        // دالة تطبيق اللغة على كل عناصر الصفحة
+        function applyLanguage(lang) {
+            const t = data[lang];
+
+            // تغيير اتجاه الصفحة (RTL / LTR)
+            const htmlTag = document.documentElement;
+            if (lang === 'ar') {
+                htmlTag.setAttribute('dir', 'rtl');
+                htmlTag.setAttribute('lang', 'ar');
+                document.querySelector('.lang-btn').textContent = 'English';
+            } else {
+                htmlTag.setAttribute('dir', 'ltr');
+                htmlTag.setAttribute('lang', 'en');
+                document.querySelector('.lang-btn').textContent = 'العربية';
+            }
+
+            // تحديث النصوص باستخدام المعرفات (IDs)
+            document.getElementById('name').textContent = t.name;
+            document.getElementById('title').textContent = t.title;
+
+            document.getElementById('sec-personal').textContent = t.secPersonal;
+            document.getElementById('lbl-email').textContent = t.lblEmail;
+            document.getElementById('lbl-email2').textContent = t.lblEmail2;
+            document.getElementById('lbl-phone').textContent = t.lblPhone;
+            document.getElementById('lbl-phone2').textContent = t.lblPhone2;
+            document.getElementById('lbl-birth').textContent = t.lblBirth;
+
+            document.getElementById('sec-profile').textContent = t.secProfile;
+            document.getElementById('txt-profile').textContent = t.txtProfile;
+
+            document.getElementById('sec-experience').textContent = t.secExperience;
+            document.getElementById('job1-title').textContent = t.job1Title;
+            document.getElementById('job1-date').textContent = t.job1Date;
+            document.getElementById('job2-title').textContent = t.job2Title;
+            document.getElementById('job2-date').textContent = t.job2Date;
+
+            // تحديث قوائم الخبرات (ul > li)
+            const job1List = document.getElementById('job1-details');
+            job1List.innerHTML = t.job1Details.map(item => `<li>${item}</li>`).join('');
+
+            const job2List = document.getElementById('job2-details');
+            job2List.innerHTML = t.job2Details.map(item => `<li>${item}</li>`).join('');
+
+            document.getElementById('sec-education').textContent = t.secEducation;
+            document.getElementById('edu-title').textContent = t.eduTitle;
+            document.getElementById('edu-school').textContent = t.eduSchool;
+            document.getElementById('edu-date').textContent = t.eduDate;
+            document.getElementById('edu-grade').innerHTML = `<strong>${t.eduGrade.split(':')[0]}:</strong> ${t.eduGrade.split(':')[1] || t.eduGrade}`;
+
+            document.getElementById('sec-courses').textContent = t.secCourses;
+            document.getElementById('c1-title').textContent = t.c1Title;
+            document.getElementById('c2-title').textContent = t.c2Title;
+
+            document.getElementById('sec-skills').textContent = t.secSkills;
+
+            // تحديث المهارات (شبكة الـ Tags)
+            const skillsContainer = document.getElementById('skills-container');
+            skillsContainer.innerHTML = t.skills.map(skill => `<span class="tag">${skill}</span>`).join('');
+
+            // تحديث النص الثابت في الفوتر (اختياري)
+            document.querySelector('footer p').textContent = (lang === 'ar') 
+                ? '© 2026 أحمد محمد - جميع الحقوق محفوظة' 
+                : '© 2026 Ahmed Mohamed - All Rights Reserved';
+        }
+
+        // تطبيق اللغة العربية عند تحميل الصفحة لأول مرة
+        document.addEventListener('DOMContentLoaded', function() {
+            applyLanguage('ar');
+        });
+    </script>
+
+</body>
+</html>
