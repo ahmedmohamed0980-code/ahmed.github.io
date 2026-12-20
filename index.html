@@ -1,192 +1,608 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>أحمد محمد ماهر | محاسب - Ahmed Mohamed Maher | Accountant</title>
-  <link href="https://googleapis.com" rel="stylesheet">
-  <style>
-    :root { --bg:#f4f6f9; --primary:#0b397b; --secondary:#4a5568; --accent:#1a73e8; --text:#1e293b; --muted:#64748b; --card:#fff; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    body { font-family:'Cairo','Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
-    header { background:var(--primary); color:#fff; padding:45px 20px; text-align:center; position:relative; }
-    header h1 { font-size:2.1rem; font-weight:700; margin-bottom:6px; }
-    .subtitle { font-size:1.2rem; opacity:0.9; margin-bottom:18px; }
-    .top-actions { position:absolute; top:20px; left:20px; display:flex; gap:10px; }
-    html[dir="ltr"] .top-actions { left:auto; right:20px; }
-    .btn { background:transparent; color:#fff; border:1.5px solid #fff; padding:6px 16px; border-radius:20px; cursor:pointer; font-weight:600; font-family:inherit; text-decoration:none; font-size:0.9rem; transition:0.3s; }
-    .btn:hover { background:#fff; color:var(--primary); }
-    .contact-bar { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:12px; }
-    .contact-bar a { background:rgba(255,255,255,0.14); color:#fff; padding:6px 14px; border-radius:18px; text-decoration:none; font-size:0.9rem; }
-    .contact-bar a:hover { background:rgba(255,255,255,0.28); }
-    .container { max-width:1050px; margin:25px auto; padding:0 20px; display:grid; gap:22px; }
-    .card { background:var(--card); padding:24px; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,0.04); }
-    .card h2 { color:var(--primary); font-size:1.3rem; margin-bottom:15px; border-bottom:2px solid #e2e8f0; padding-bottom:8px; }
-    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; }
-    .info-item span { font-weight:700; color:var(--secondary); }
-    .exp-item { margin-bottom:20px; border-right:3px solid var(--accent); padding-right:14px; }
-    html[dir="ltr"] .exp-item { border-right:none; border-left:3px solid var(--accent); padding-right:0; padding-left:14px; }
-    .exp-item:last-child { margin-bottom:0; }
-    .exp-title { font-weight:700; font-size:1.08rem; color:var(--text); }
-    .exp-meta { color:var(--muted); font-size:0.9rem; margin-bottom:8px; font-weight:600; }
-    ul { padding-right:20px; }
-    html[dir="ltr"] ul { padding-right:0; padding-left:20px; }
-    li { margin-bottom:5px; }
-    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
-    .tag { background:#e8f0fe; color:var(--primary); padding:6px 13px; border-radius:16px; font-size:0.88rem; font-weight:600; }
-    .tag.soft { background:#f1f5f9; color:var(--secondary); }
-    footer { text-align:center; padding:20px; color:var(--muted); font-size:0.9rem; }
-    @media print { .top-actions, .contact-bar { display:none; } body { background:#fff; } .card { box-shadow:none; border:1px solid #ddd; } }
-    @media (max-width:600px) { .top-actions { position:static; justify-content:center; margin-bottom:15px; } header h1 { font-size:1.65rem; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أحمد محمد ماهر | محاسب</title>
+<meta name="description" content="أحمد محمد ماهر منير، محاسب في أبوظبي بخبرة أكثر من 7 سنوات: IFRS وFMVA وFPAP وOdoo وExcel. Accountant in Abu Dhabi with 7+ years of UAE experience.">
+<meta property="og:title" content="Ahmed Mohamed Maher | Accountant">
+<meta property="og:description" content="Cost Accounting | Financial Reporting | Operational Control. IFRS, FMVA, FPAP, Odoo 19.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="theme-color" content="#0a2f57">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230a2f57'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23d6b365'%3EAM%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Playfair Display";font-weight:500;font-display:swap;src:url(fonts/playfair-display-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Playfair Display";font-weight:600;font-display:swap;src:url(fonts/playfair-display-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Playfair Display";font-weight:700;font-display:swap;src:url(fonts/playfair-display-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Noto Naskh Arabic";font-weight:500;font-display:swap;src:url(fonts/noto-naskh-arabic-arabic-500-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Noto Naskh Arabic";font-weight:600;font-display:swap;src:url(fonts/noto-naskh-arabic-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Noto Naskh Arabic";font-weight:700;font-display:swap;src:url(fonts/noto-naskh-arabic-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* Concept: the page reads like a financial statement. Steel-blue ground and navy ink come from
+   the LinkedIn banner; the double rule is the accountant's "final total" underline. */
+:root{
+  --paper:#f4f6f8; --ground:#d6dfe3; --surface:#ffffff; --alt:#eaeff3;
+  --ink:#0a2f57; --text:#1c2b3a; --muted:#566879; --rule:#c3ced8;
+  --brass:#8a6a1c; --band:#0a2f57; --band-fg:#f4f6f8; --thumb:#e4eaf0;
+  --display:"Playfair Display","Noto Naskh Arabic",Georgia,serif;
+  --body:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --paper:#0e1722; --ground:#13202e; --surface:#172433; --alt:#111d2a;
+  --ink:#a9c8ec; --text:#dbe4ee; --muted:#93a4b6; --rule:#2b3c4f;
+  --brass:#d6b365; --band:#0b2342; --band-fg:#eef3f8; --thumb:#1d2d40; color-scheme:dark}}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--text);font-family:var(--body);font-size:1.0625rem;line-height:1.75;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+html[lang="ar"] .en{display:none}
+html[lang="en"] .ar{display:none}
+.wrap{width:100%;max-width:1160px;margin-inline:auto;padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3,h4{text-wrap:balance}
+html[lang="en"] body{line-height:1.65}
+
+/* buttons */
+.btn{display:inline-block;border:1.5px solid var(--ink);color:var(--ink);background:transparent;padding:.55rem 1.15rem;border-radius:3px;text-decoration:none;font-weight:500;font-size:.95rem;cursor:pointer;line-height:1.4}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{background:transparent;color:var(--ink)}
+.btn.sm{padding:.4rem .9rem;font-size:.88rem}
+.link-btn{background:none;border:0;border-bottom:1.5px solid var(--brass);padding:0 0 1px;cursor:pointer;color:var(--ink);font-weight:500;font-size:.95rem;margin-top:.9rem}
+.link-btn:hover{color:var(--brass)}
+
+/* hero */
+.hero{position:relative;background:var(--ground);overflow:hidden;padding-block:3.5rem 4rem}
+.hero-art{position:absolute;top:0;bottom:0;inset-inline-end:0;height:100%;width:auto;max-width:none;pointer-events:none;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 45%);mask-image:linear-gradient(to right,transparent 0,#000 45%)}
+html[dir="rtl"] .hero-art{transform:scaleX(-1)}
+@media (prefers-color-scheme:dark){.hero-art{display:none}}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.portrait{width:140px;height:140px;border-radius:50%;object-fit:cover;border:5px solid var(--surface);box-shadow:0 0 0 1px var(--rule);margin-bottom:1.5rem}
+h1{font-family:var(--display);font-weight:700;color:var(--ink);font-size:clamp(2.3rem,5.2vw,3.9rem);line-height:1.18}
+html[lang="en"] h1{font-weight:600;line-height:1.1;letter-spacing:-.01em}
+.role-line{margin-top:1rem;font-size:1.2rem;font-weight:500;color:var(--text)}
+.focus{margin-top:.35rem;color:var(--muted);font-size:1rem}
+.motto{margin-top:1rem;font-family:var(--display);font-weight:600;font-size:1.2rem;color:var(--brass)}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.75rem}
+
+/* statement card */
+.statement{background:var(--surface);border:1px solid var(--rule);padding:1.6rem 1.6rem 1.4rem;border-radius:2px;min-width:0}
+.statement h2{font-family:var(--display);font-size:1.45rem;color:var(--ink);font-weight:700;line-height:1.3}
+html[lang="en"] .statement h2{font-weight:600}
+.stmt-sub{color:var(--muted);font-size:.88rem;line-height:1.5;margin:.3rem 0 1rem}
+.ledger{list-style:none;font-variant-numeric:tabular-nums}
+.ledger li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.2rem 1rem;padding:.6rem 0;border-bottom:1px dotted var(--rule);align-items:baseline;font-size:.93rem}
+.l-period{color:var(--muted);white-space:nowrap}
+.l-role small{color:var(--muted);font-size:.82rem;margin-inline-start:.35rem}
+.l-dur{white-space:nowrap;text-align:end}
+.ledger .total{grid-template-columns:minmax(0,1fr) auto;border-bottom:3px double var(--ink);border-top:1px solid var(--ink);font-weight:600;color:var(--ink);margin-top:.35rem;font-size:1rem}
+
+.ledger .total .l-period{display:none}
+/* nav */
+.topnav{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--rule)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px}
+.nav-links{display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none;min-width:0}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{white-space:nowrap;text-decoration:none;color:var(--muted);font-weight:500;font-size:.95rem;padding:.35rem .8rem;border-bottom:2px solid transparent}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a.active{color:var(--ink);border-bottom-color:var(--brass)}
+.lang{flex:none;background:none;border:1.5px solid var(--rule);color:var(--ink);padding:.3rem .9rem;border-radius:3px;cursor:pointer;font-weight:500;font-size:.9rem}
+.lang:hover{border-color:var(--ink)}
+
+/* sections */
+.sec{padding-block:4.5rem}
+.sec.alt{background:var(--alt)}
+.sec-title{font-family:var(--display);color:var(--ink);font-size:clamp(1.7rem,3vw,2.15rem);font-weight:700;line-height:1.3;padding-bottom:.55rem;border-bottom:3px double var(--rule);margin-bottom:2rem}
+html[lang="en"] .sec-title{font-weight:600}
+.sec-note{color:var(--muted);margin:-1rem 0 1.5rem}
+.about-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:start}
+.about-grid .sec-title{margin-bottom:1.25rem}
+.lead{max-width:62ch;font-size:1.1rem}
+.facts{display:grid;gap:0;border-top:1px solid var(--rule);margin-top:.25rem}
+.facts div{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--rule)}
+.facts dt{color:var(--muted);font-size:.93rem}
+.facts dd{font-weight:500}
+html[dir="rtl"] .facts dd[dir="ltr"]{text-align:right}
+
+/* experience */
+.employer{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:1.5rem clamp(1.5rem,4vw,3rem);padding-block:2rem;border-top:1px solid var(--rule)}
+.employer:first-of-type{border-top:0;padding-top:0}
+.employer-head h3{font-family:var(--display);font-size:1.3rem;line-height:1.35;color:var(--ink);font-weight:700}
+html[lang="en"] .employer-head h3{font-weight:600}
+.employer-head p{color:var(--muted);font-size:.93rem;line-height:1.5;margin-top:.25rem}
+.employer-head .span{font-variant-numeric:tabular-nums;margin-top:.6rem}
+.role{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:.5rem 1.5rem;padding-bottom:1.75rem}
+.role:last-child{padding-bottom:0}
+.role .when{color:var(--brass);font-weight:600;font-size:.93rem;font-variant-numeric:tabular-nums;padding-top:.2rem}
+.role h4{font-size:1.1rem;font-weight:600;color:var(--text);line-height:1.5}
+.role ul{margin-top:.5rem;padding-inline-start:1.15rem}
+.role li{margin-bottom:.4rem;max-width:68ch}
+.role li::marker{color:var(--brass)}
+.highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,4vw,3rem);margin-top:2.5rem;padding-top:2rem;border-top:3px double var(--rule)}
+.highlights h3{font-size:1.08rem;font-weight:600;color:var(--ink);line-height:1.5;margin-bottom:.4rem}
+.highlights p{max-width:60ch}
+
+/* certificates */
+.filters{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;border-bottom:1px solid var(--rule);margin-bottom:2rem}
+.filters button{background:none;border:0;border-bottom:2px solid transparent;padding:.5rem 0;margin-bottom:-1px;cursor:pointer;color:var(--muted);font-weight:500;font-size:.98rem}
+.filters button:hover{color:var(--ink)}
+.filters button.on{color:var(--ink);border-bottom-color:var(--brass)}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:2.25rem 1.75rem}
+.cert{display:flex;flex-direction:column;gap:.2rem;text-decoration:none;min-width:0}
+.cert[hidden]{display:none}
+.thumb{display:grid;place-items:center;aspect-ratio:4/3;background:var(--thumb);border:1px solid var(--rule);padding:12px;margin-bottom:.7rem;overflow:hidden}
+.thumb img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;box-shadow:0 1px 8px rgba(10,47,87,.22)}
+.cert:hover .thumb{border-color:var(--ink)}
+.cert-title{font-weight:600;color:var(--ink);line-height:1.5}
+.cert-org{color:var(--muted);font-size:.92rem;line-height:1.5}
+.cert-meta{display:flex;flex-wrap:wrap;gap:.1rem 1rem;font-size:.86rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.cert-meta .ref::before{content:"ID ";color:var(--brass);font-weight:600}
+.cert .note{font-size:.84rem;color:var(--brass);font-weight:500}
+.more-courses{margin-top:2.5rem;padding-top:1.25rem;border-top:1px solid var(--rule);color:var(--muted);font-size:.95rem;max-width:80ch}
+
+/* education */
+.edu{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:1rem 2rem;align-items:center}
+.edu h3{font-size:1.15rem;font-weight:600;color:var(--ink)}
+.edu p{color:var(--muted)}
+.edu .link-btn{margin-top:0;justify-self:start}
+.edu-meta{font-variant-numeric:tabular-nums}
+
+/* skills */
+.skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem}
+.skills-grid h3{font-size:1.05rem;font-weight:600;color:var(--ink);margin-bottom:.6rem}
+.plain{list-style:none}
+.plain li{padding:.5rem 0;border-bottom:1px solid var(--rule);line-height:1.55}
+.plain li:first-child{border-top:1px solid var(--rule)}
+
+/* contact band */
+.band{background:var(--band);color:var(--band-fg);padding-block:3.25rem}
+.band-inner{display:flex;flex-wrap:wrap;gap:2rem 4rem;justify-content:space-between;align-items:center}
+.band h2{font-family:var(--display);font-size:clamp(1.5rem,3vw,2rem);font-weight:700;line-height:1.35}
+html[lang="en"] .band h2{font-weight:600}
+.band p{opacity:.8;margin-top:.3rem}
+.band-contact{display:grid;gap:.4rem}
+.band-contact a{color:var(--band-fg);text-decoration:none;font-size:1.1rem;font-weight:500;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:.25rem;width:fit-content}
+.band-contact a:hover{border-bottom-color:var(--brass)}
+.foot{padding-block:1.5rem;color:var(--muted);font-size:.88rem;text-align:center}
+
+/* viewer */
+dialog{border:0;padding:0;margin:auto;width:min(1080px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--surface);color:var(--text);flex-direction:column}
+dialog[open]{display:flex}
+dialog::backdrop{background:rgba(6,16,28,.8)}
+.v-head{display:flex;justify-content:space-between;gap:1rem;padding:1rem 1.25rem;border-bottom:1px solid var(--rule)}
+.v-head h2{font-family:var(--display);font-size:1.2rem;color:var(--ink);line-height:1.4;font-weight:700}
+html[lang="en"] .v-head h2{font-weight:600}
+.v-head p{color:var(--muted);font-size:.88rem;line-height:1.5;margin-top:.15rem}
+.v-close{flex:none;width:2.4rem;height:2.4rem;background:none;border:1px solid var(--rule);border-radius:3px;font-size:1.5rem;line-height:1;cursor:pointer;color:var(--ink)}
+.v-close:hover{border-color:var(--ink)}
+.v-pages{display:flex;gap:.5rem;padding:.6rem 1.25rem 0}
+.v-pages:empty{display:none}
+.v-pages button{background:none;border:1px solid var(--rule);border-radius:3px;padding:.2rem .8rem;cursor:pointer;font-size:.88rem}
+.v-pages button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.v-stage{flex:1;min-height:0;overflow:auto;padding:1rem;background:var(--thumb);display:grid;place-items:start center}
+.v-stage img{max-width:100%;height:auto;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.v-foot{display:flex;flex-wrap:wrap;gap:.6rem 1rem;justify-content:space-between;padding:.8rem 1.25rem;border-top:1px solid var(--rule)}
+.v-nav,.v-links{display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* responsive */
+@media (max-width:900px){
+  .hero-grid,.about-grid,.employer,.highlights,.skills-grid{grid-template-columns:minmax(0,1fr)}
+  .edu{grid-template-columns:minmax(0,1fr)}
+  .hero{padding-block:2.5rem 3rem}
+  .sec{padding-block:3.25rem}
+  .hero-art{display:none}
+}
+@media (max-width:560px){
+  body{font-size:1rem}
+  .role{grid-template-columns:minmax(0,1fr)}
+  .facts div{grid-template-columns:7rem minmax(0,1fr)}
+  .ledger li{grid-template-columns:minmax(0,1fr) auto}
+  .ledger .l-role{grid-column:1/-1;grid-row:2}
+  .ledger .total .l-role{grid-column:1;grid-row:1}
+  .portrait{width:112px;height:112px}
+  .nav-inner{gap:.5rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+  .topnav,.cta-row,.link-btn,.filters,dialog,.hero-art{display:none!important}
+  body{background:#fff;color:#000;font-size:10pt}
+  .hero,.sec.alt{background:#fff}
+  .sec{padding-block:1.2rem}
+  .cert-grid{grid-template-columns:repeat(3,1fr)}
+  .employer,.cert,.statement{break-inside:avoid}
+  .band{background:#fff;color:#000;border-top:1px solid #000}
+  .band-contact a{color:#000}
+}
+</style>
 </head>
 <body>
 
-<header>
-  <div class="top-actions">
-    <button class="btn" onclick="toggleLang()" id="langBtn">English</button>
-    <button class="btn" onclick="window.print()" data-ar="طباعة / PDF" data-en="Print / PDF">طباعة / PDF</button>
-  </div>
-  <h1 data-ar="أحمد محمد ماهر منير" data-en="Ahmed Mohamed Maher Monir">أحمد محمد ماهر منير</h1>
-  <div class="subtitle" data-ar="محاسب | أكثر من 7 سنوات خبرة في الإمارات" data-en="Accountant | 7+ Years UAE Experience">محاسب | أكثر من 7 سنوات خبرة في الإمارات</div>
-  <div class="contact-bar">
-    <a href="tel:+971545433502">📞 +971 54 543 3502</a>
-    <a href="https://wa.me" target="_blank">💬 WhatsApp</a>
-    <a href="mailto:ahmedmohamed0980@gmail.com">✉️ ahmedmohamed0980@gmail.com</a>
+<header class="hero">
+  <img class="hero-art" src="assets/hero-art.webp" alt="" width="643" height="1890">
+  <div class="wrap hero-grid">
+    <div class="identity">
+      <img class="portrait" src="assets/profile.jpg" alt="" width="140" height="140">
+      <h1><span class="ar">أحمد محمد ماهر منير</span><span class="en">Ahmed Mohamed Maher Monir</span></h1>
+      <p class="role-line"><span class="ar">محاسب في أبوظبي، أكثر من 7 سنوات خبرة في الإمارات</span><span class="en">Accountant in Abu Dhabi, 7+ years of UAE experience</span></p>
+      <p class="focus"><span class="ar">المحاسبة التحليلية للتكاليف | التقارير المالية | الرقابة التشغيلية</span><span class="en">Cost Accounting | Financial Reporting | Operational Control</span></p>
+      <p class="motto"><span class="ar">الدقة. النزاهة. الثقة.</span><span class="en">Precision. Integrity. Confidence.</span></p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://wa.me/971545433502" target="_blank" rel="noopener"><span class="ar">تواصل عبر واتساب</span><span class="en">Message on WhatsApp</span></a>
+        <a class="btn" href="mailto:ahmedmohamed0980@gmail.com"><span class="ar">أرسل بريداً إلكترونياً</span><span class="en">Send an email</span></a>
+        <a class="btn" href="assets/Ahmed_Maher_CV.docx" download><span class="ar">تحميل السيرة الذاتية</span><span class="en">Download CV</span></a>
+      </div>
+    </div>
+
+    <aside class="statement" aria-labelledby="stmt-h">
+      <h2 id="stmt-h"><span class="ar">كشف الخبرة</span><span class="en">Statement of experience</span></h2>
+      <p class="stmt-sub"><span class="ar">كما هو مسجل لدى وزارة الموارد البشرية والتوطين بتاريخ 29/06/2026</span><span class="en">As recorded by the UAE Ministry of Human Resources and Emiratisation on 29/06/2026</span></p>
+      <ol class="ledger">
+<li>
+  <span class="l-period"><span class="ar">10/2024 – الآن</span><span class="en">10/2024 – Present</span></span>
+  <span class="l-role"><span class="ar">محاسب</span><span class="en">Accountant</span> <small>ROADCO</small></span>
+  <span class="l-dur"><span class="ar">1 س 11 ش 29 ي</span><span class="en">1y 11m 29d</span></span>
+</li>
+<li>
+  <span class="l-period"><span class="ar">11/2022 – 10/2024</span><span class="en">11/2022 – 10/2024</span></span>
+  <span class="l-role"><span class="ar">محاسب مساعد</span><span class="en">Assistant Accountant</span> <small>ROADCO</small></span>
+  <span class="l-dur"><span class="ar">1 س 10 ش 29 ي</span><span class="en">1y 10m 29d</span></span>
+</li>
+<li>
+  <span class="l-period"><span class="ar">06/2021 – 09/2022</span><span class="en">06/2021 – 09/2022</span></span>
+  <span class="l-role"><span class="ar">محاسب</span><span class="en">Accountant</span> <small>Emirates Line</small></span>
+  <span class="l-dur"><span class="ar">1 س 2 ش 22 ي</span><span class="en">1y 2m 22d</span></span>
+</li>
+<li>
+  <span class="l-period"><span class="ar">06/2019 – 06/2021</span><span class="en">06/2019 – 06/2021</span></span>
+  <span class="l-role"><span class="ar">كاتب حسابات</span><span class="en">Accounting Clerk</span> <small>Emirates Line</small></span>
+  <span class="l-dur"><span class="ar">1 س 11 ش 30 ي</span><span class="en">1y 11m 30d</span></span>
+</li>
+        <li class="total">
+          <span class="l-period"></span>
+          <span class="l-role"><span class="ar">إجمالي الخبرة في الإمارات</span><span class="en">Total UAE experience</span></span>
+          <span class="l-dur"><span class="ar">7+ سنوات</span><span class="en">7+ years</span></span>
+        </li>
+      </ol>
+      <button class="link-btn" type="button" data-open="experience-letter"><span class="ar">عرض الخطاب الرسمي</span><span class="en">View the official letter</span></button>
+    </aside>
   </div>
 </header>
 
-<div class="container">
-  <section class="card">
-    <h2 data-ar="🆔 البيانات الشخصية" data-en="🆔 Personal Details">🆔 البيانات الشخصية</h2>
-    <div class="grid-2">
-      <div class="info-item"><span data-ar="الموقع: " data-en="Location: ">الموقع: </span><b data-ar="أبوظبي، الإمارات العربية المتحدة" data-en="Abu Dhabi, UAE">أبوظبي، الإمارات العربية المتحدة</b></div>
-      <div class="info-item"><span data-ar="الجنسية: " data-en="Nationality: ">الجنسية: </span><b data-ar="مصري" data-en="Egyptian">مصري</b></div>
-      <div class="info-item"><span data-ar="تاريخ الميلاد: " data-en="Date of Birth: ">تاريخ الميلاد: </span><b data-ar="01 إبريل 1997" data-en="01 April 1997">01 إبريل 1997</b></div>
-      <div class="info-item"><span data-ar="رخصة القيادة: " data-en="Driving License: ">رخصة القيادة: </span><b data-ar="الإمارات ومصر" data-en="UAE & Egypt">الإمارات ومصر</b></div>
-      <div class="info-item"><span data-ar="هاتف إضافي: " data-en="Secondary Phone: ">هاتف إضافي: </span><b>+20 111 225 8114</b></div>
+<nav class="topnav" aria-label="Sections">
+  <div class="wrap nav-inner">
+    <div class="nav-links">
+      <a href="#about"><span class="ar">نبذة</span><span class="en">About</span></a>
+      <a href="#experience"><span class="ar">الخبرة</span><span class="en">Experience</span></a>
+      <a href="#certificates"><span class="ar">الشهادات</span><span class="en">Certificates</span></a>
+      <a href="#education"><span class="ar">التعليم</span><span class="en">Education</span></a>
+      <a href="#skills"><span class="ar">المهارات</span><span class="en">Skills</span></a>
+      <a href="#contact"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+    </div>
+    <button id="lang" class="lang" type="button"><span class="ar">English</span><span class="en">العربية</span></button>
+  </div>
+</nav>
+
+<main>
+  <section id="about" class="sec">
+    <div class="wrap about-grid">
+      <div>
+        <h2 class="sec-title"><span class="ar">نبذة مهنية</span><span class="en">Professional summary</span></h2>
+        <p class="lead"><span class="ar">محاسب بخبرة تزيد عن 7 سنوات في دولة الإمارات في المحاسبة العامة، إعداد التقارير المالية، رقابة العهد النقدية، التحصيل، ومسك الدفاتر عبر أنظمة ERP. حاصل على شهادات معتمدة في معايير التقارير المالية الدولية (IFRS)، والنمذجة والتقييم المالي (FMVA)، والتخطيط والتحليل المالي (FPAP)، وإكسل المتقدم، ونظام Odoo 19، وأسعى لشغل منصب محاسبي أو مالي يتيح لي إضافة قيمة حقيقية والنمو المهني.</span><span class="en">Accountant with over 7 years of UAE experience in general accounting, financial reporting, petty cash control, collections and ERP-based bookkeeping. Certified in IFRS, financial modeling and valuation (FMVA), financial planning and analysis (FPAP), advanced Excel and Odoo 19, seeking an accounting or finance position where I can add value and grow.</span></p>
+      </div>
+      <dl class="facts">
+        <div><dt><span class="ar">الموقع</span><span class="en">Location</span></dt><dd><span class="ar">أبوظبي، الإمارات العربية المتحدة</span><span class="en">Abu Dhabi, UAE</span></dd></div>
+        <div><dt><span class="ar">الجنسية</span><span class="en">Nationality</span></dt><dd><span class="ar">مصري</span><span class="en">Egyptian</span></dd></div>
+        <div><dt><span class="ar">تاريخ الميلاد</span><span class="en">Date of birth</span></dt><dd><span class="ar">1 أبريل 1997</span><span class="en">1 April 1997</span></dd></div>
+        <div><dt><span class="ar">رخصة القيادة</span><span class="en">Driving license</span></dt><dd><span class="ar">الإمارات ومصر</span><span class="en">UAE and Egypt</span></dd></div>
+        <div><dt><span class="ar">الهاتف</span><span class="en">Phone</span></dt><dd dir="ltr">+971 54 543 3502</dd></div>
+        <div><dt><span class="ar">هاتف إضافي</span><span class="en">Second phone</span></dt><dd dir="ltr">+20 111 225 8114</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section class="card">
-    <h2 data-ar="👤 الملخص المهني" data-en="👤 Professional Objective">👤 الملخص المهني</h2>
-    <p data-ar="محاسب بخبرة تزيد عن 7 سنوات في دولة الإمارات في المحاسبة العامة، إعداد التقارير المالية، رقابة العهد النقدية، التحصيل، ومسك الدفاتر عبر أنظمة ERP. حاصل على شهادات معتمدة في معايير التقارير المالية الدولية (IFRS)، والنمذجة والتقييم المالي (FMVA)، والتخطيط والتحليل المالي (FPAP)، وإكسل المتقدم، ونظام Odoo 19، وأسعى لشغل منصب محاسبي أو مالي يتيح لي إضافة قيمة حقيقية والنمو المهني."
-       data-en="Accountant with over 7 years of UAE experience in general accounting, financial reporting, petty cash control, collections and ERP-based bookkeeping. Certified in IFRS, financial modeling and valuation (FMVA), financial planning and analysis (FPAP), advanced Excel and Odoo 19, seeking a challenging accounting or finance position where I can add value and grow.">
-      محاسب بخبرة تزيد عن 7 سنوات في دولة الإمارات في المحاسبة العامة، إعداد التقارير المالية، رقابة العهد النقدية، التحصيل، ومسك الدفاتر عبر أنظمة ERP. حاصل على شهادات معتمدة في معايير التقارير المالية الدولية (IFRS)، والنمذجة والتقييم المالي (FMVA)، والتخطيط والتحليل المالي (FPAP)، وإكسل المتقدم، ونظام Odoo 19، وأسعى لشغل منصب محاسبي أو مالي يتيح لي إضافة قيمة حقيقية والنمو المهني.
-    </p>
-  </section>
-
-  <section class="card">
-    <h2 data-ar="💼 الخبرة العملية" data-en="💼 Work Experience">💼 الخبرة العملية</h2>
-
-    <div class="exp-item">
-      <div class="exp-title" data-ar="محاسب | ROADCO Transport LLC (مصفح M36) - أبوظبي" data-en="Accountant | ROADCO Transport LLC (Mussafah M36) - Abu Dhabi">محاسب | ROADCO Transport LLC (مصفح M36) - أبوظبي</div>
-      <div class="exp-meta" data-ar="أكتوبر 2024 - الحالي" data-en="Oct 2024 - Present">أكتوبر 2024 - الحالي</div>
-      <ul>
-        <li data-ar="ترحيل كافة المعاملات المالية وإعداد ميزان المراجعة والميزانية العمومية وقائمة الدخل والتدفقات النقدية." data-en="Post all financial transactions and prepare the trial balance, balance sheet, income statement and cash flow statement.">ترحيل كافة المعاملات المالية وإعداد ميزان المراجعة والميزانية العمومية وقائمة الدخل والتدفقات النقدية.</li>
-        <li data-ar="إصدار فواتير العملاء وإعداد تقارير الأرباح والخسائر الشهرية لكل شاحنة." data-en="Issue client invoices and prepare monthly Profit & Loss summary reports per truck.">إصدار فواتير العملاء وإعداد تقارير الأرباح والخسائر الشهرية لكل شاحنة.</li>
-        <li data-ar="متابعة العهد النقدية لدى الموظفين وتحصيل المستحقات والأرصدة القائمة." data-en="Track petty cash held by employees and follow up collections and outstanding balances.">متابعة العهد النقدية لدى الموظفين وتحصيل المستحقات والأرصدة القائمة.</li>
-        <li data-ar="العمل على نظام Odoo 18 ERP ومتابعة الشاحنات ووقود الديزل في الخزانات عبر نظام GPS." data-en="Work on Odoo ERP (Odoo 18) and track trucks and diesel fuel in tanks through the GPS system.">العمل على نظام Odoo 18 ERP ومتابعة الشاحنات ووقود الديزل في الخزانات عبر نظام GPS.</li>
-        <li data-ar="متابعة لوجستيات الرحلات المحلية والدولية وإدارة ديون ومخالفات السائقين عبر لوحة تحكم Excel." data-en="Follow up logistics for international and local trips; maintain and track driver debts and fines through an Excel dashboard.">متابعة لوجستيات الرحلات المحلية والدولية وإدارة ديون ومخالفات السائقين عبر لوحة تحكم Excel.</li>
-      </ul>
-    </div>
-
-    <div class="exp-item">
-      <div class="exp-title" data-ar="محاسب مساعد | ROADCO Transport LLC (ورشة مصفح) - أبوظبي" data-en="Assistant Accountant | ROADCO Transport LLC (Mussafah Workshop) - Abu Dhabi">محاسب مساعد | ROADCO Transport LLC (ورشة مصفح) - أبوظبي</div>
-      <div class="exp-meta" data-ar="نوفمبر 2022 - أكتوبر 2024" data-en="Nov 2022 - Oct 2024">نوفمبر 2022 - أكتوبر 2024</div>
-      <ul>
-        <li data-ar="تسجيل القيود اليومية (المدين والدائن) ودعم إقفال الحسابات الشهرية." data-en="Recorded daily financial transactions, posted debits and credits and supported month-end closing.">تسجيل القيود اليومية (المدين والدائن) ودعم إقفال الحسابات الشهرية.</li>
-        <li data-ar="إعداد فواتير العملاء وتقارير الأرباح والخسائر الشهرية للشاحنات." data-en="Prepared invoices for clients and monthly truck P&L summary reports.">إعداد فواتير العملاء وتقارير الأرباح والخسائر الشهرية للشاحنات.</li>
-        <li data-ar="متابعة العهد النقدية ودعم مراقبة الوقود عبر GPS ومتابعة حركة الرحلات." data-en="Tracked petty cash and supported GPS and diesel fuel monitoring and trip logistics follow-up.">متابعة العهد النقدية ودعم مراقبة الوقود عبر GPS ومتابعة حركة الرحلات.</li>
-      </ul>
-    </div>
-
-    <div class="exp-item">
-      <div class="exp-title" data-ar="محاسب | شركة خط الإمارات الدولية لإدارة العقارات - أبوظبي" data-en="Accountant | Emirates Line International Real Estate Management - Abu Dhabi">محاسب | شركة خط الإمارات الدولية لإدارة العقارات - أبوظبي</div>
-      <div class="exp-meta" data-ar="يونيو 2021 - سبتمبر 2022" data-en="Jun 2021 - Sep 2022">يونيو 2021 - سبتمبر 2022</div>
-      <ul>
-        <li data-ar="إدارة كافة المعاملات المالية والقيود المحاسبية وإعداد القوائم المالية." data-en="Managed all financial transactions, posted debits and credits, recorded transactions and produced financial statements.">إدارة كافة المعاملات المالية والقيود المحاسبية وإعداد القوائم المالية.</li>
-        <li data-ar="مراقبة وتعويض صندوق النقدية (Petty Cash) وإعداد التقرير الشهري له." data-en="Monitored and replenished the petty cash fund and prepared a monthly petty cash summary report.">مراقبة وتعويض صندوق النقدية (Petty Cash) وإعداد التقرير الشهري له.</li>
-        <li data-ar="متابعة التحصيل من العملاء وإيداع رواتب الموظفين والعمال عبر نظام حماية الأجور (WPS)." data-en="Followed up collections with clients and deposited employee and worker salaries through the Wage Protection System (WPS) at the exchange.">متابعة التحصيل من العملاء وإيداع رواتب الموظفين والعمال عبر نظام حماية الأجور (WPS).</li>
-        <li data-ar="العمل على برنامج Falcon Pro العقاري والمساهمة في تحسين أداء الأعمال وزيادة الإيرادات بنسبة 38% مقارنة بالعام السابق." data-en="Worked on Falcon Pro real estate software; contributed to improving business performance by 38% and increasing revenue compared to the previous financial year.">العمل على برنامج Falcon Pro العقاري والمساهمة في تحسين أداء الأعمال وزيادة الإيرادات بنسبة 38% مقارنة بالعام السابق.</li>
-      </ul>
-    </div>
-
-    <div class="exp-item">
-      <div class="exp-title" data-ar="كاتب حسابات | شركة خط الإمارات الدولية لإدارة العقارات - أبوظبي" data-en="Accounting Clerk | Emirates Line International Real Estate Management - Abu Dhabi">كاتب حسابات | شركة خط الإمارات الدولية لإدارة العقارات - أبوظبي</div>
-      <div class="exp-meta" data-ar="يونيو 2019 - يونيو 2021" data-en="Jun 2019 - Jun 2021">يونيو 2019 - يونيو 2021</div>
-      <ul>
-        <li data-ar="تسجيل المعاملات المالية وأرشفة نسخ الفواتير ودعم إدارة صندوق النقدية." data-en="Recorded financial transactions, scanned and filed copies of invoices and supported the petty cash fund.">تسجيل المعاملات المالية وأرشفة نسخ الفواتير ودعم إدارة صندوق النقدية.</li>
-        <li data-ar="مساعدة فريق المحاسبة في متابعة التحصيلات والمهام المحاسبية اليومية." data-en="Assisted the accounting team with collections follow-up and daily accounting tasks.">مساعدة فريق المحاسبة في متابعة التحصيلات والمهام المحاسبية اليومية.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="card">
-    <h2 data-ar="📊 المشاريع والتكريم" data-en="📊 Projects & Honors">📊 المشاريع والتكريم</h2>
-    <ul>
-      <li data-ar="نظام متابعة ديون ومخالفات السائقين (Excel): تصميم ملف Excel متكامل يضم لوحة ملخص الديون وصفحة ملخص السائقين لعرض وطباعة مديونية أي سائق بنقرة واحدة." data-en="Driver Debts and Fines Tracker (Excel): Built an Excel workbook with a Debt Summary dashboard and a Drivers Summary sheet linked to it, so any driver's debts can be displayed and printed with one click.">نظام متابعة ديون ومخالفات السائقين (Excel): تصميم ملف Excel متكامل يضم لوحة ملخص الديون وصفحة ملخص السائقين لعرض وطباعة مديونية أي سائق بنقرة واحدة.</li>
-      <li data-ar="شهادة تقدير من شركة خط الإمارات الدولية لإدارة العقارات (07/2021) للمساهمة الإيجابية في مبادرة تطوير الأداء وجودة العمل." data-en="Certificate of Appreciation from Emirates Line International Real Estate Management (07/2021) for positive contribution and cooperation in the initiative to improve the institution's performance and work quality.">شهادة تقدير من شركة خط الإمارات الدولية لإدارة العقارات (07/2021) للمساهمة الإيجابية في مبادرة تطوير الأداء وجودة العمل.</li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2 data-ar="🎓 التعليم" data-en="🎓 Education">🎓 التعليم</h2>
-    <p><strong data-ar="بكالوريوس التجارة (شعبة المحاسبة)" data-en="Bachelor's degree in Commerce (Accounting)">بكالوريوس التجارة (شعبة المحاسبة)</strong></p>
-    <p data-ar="المعهد العالي للإدارة والحاسب الآلي - مصر | التخرج: 2018 | التقدير: جيد جداً (81.18%)" data-en="High Institute for Management and Computer, Egypt | Graduated: 2018 | Grade: Very Good (81.18%)">المعهد العالي للإدارة والحاسب الآلي - مصر | التخرج: 2018 | التقدير: جيد جداً (81.18%)</p>
-  </section>
-
-  <section class="card">
-    <h2 data-ar="📜 الشهادات المهنية والدورات" data-en="📜 Certifications & Courses">📜 الشهادات المهنية والدورات</h2>
-    <ul>
-      <li data-ar="محلل النمذجة المالية والتقييم (FMVA) - معهد التمويل المؤسسي (CFI) | 08/2026" data-en="Financial Modeling & Valuation Analyst (FMVA), Corporate Finance Institute (CFI) | 08/2026">محلل النمذجة المالية والتقييم (FMVA) - معهد التمويل المؤسسي (CFI) | 08/2026</li>
-      <li data-ar="أخصائي التخطيط والتحليل المالي (FPAP) - معهد التمويل المؤسسي (CFI) | 07/2026" data-en="Financial Planning & Analysis Professional (FPAP), Corporate Finance Institute (CFI) | 07/2026">أخصائي التخطيط والتحليل المالي (FPAP) - معهد التمويل المؤسسي (CFI) | 07/2026</li>
-      <li data-ar="شهادة Odoo 19 الوظيفية المعتمدة - شركة Odoo S.A. | 06/2026" data-en="Odoo 19 Functional Certification, Odoo S.A. | 06/2026">شهادة Odoo 19 الوظيفية المعتمدة - شركة Odoo S.A. | 06/2026</li>
-      <li data-ar="الشهادة الدولية في التقارير المالية (IFRS) - جمعية المحاسبين القانونيين المعتمدين (ACCA) | 10/2023" data-en="Certificate in International Financial Reporting (IFRS), ACCA | 10/2023">الشهادة الدولية في التقارير المالية (IFRS) - جمعية المحاسبين القانونيين المعتمدين (ACCA) | 10/2023</li>
-      <li data-ar="دورات متخصصة: مهارات Excel للمحترفين (CFI - 08/2026)، أساسيات تحليل البيانات في Excel (CFI - 10/2023)، والمالية والمحاسبة (IBMI - 06/2022)." data-en="Courses: Excel Skills for Professionals Specialization (CFI, 08/2026), Fundamentals of Data Analysis in Excel (CFI, 10/2023), Finance and Accounting (IBMI, 06/2022).">دورات متخصصة: مهارات Excel للمحترفين (CFI - 08/2026)، أساسيات تحليل البيانات في Excel (CFI - 10/2023)، والمالية والمحاسبة (IBMI - 06/2022).</li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2 data-ar="⚡ المهارات واللغات" data-en="⚡ Skills & Languages">⚡ المهارات واللغات</h2>
-    <p><strong data-ar="المهارات المهنية والتقنية:" data-en="Hard Skills:">المهارات المهنية والتقنية:</strong></p>
-    <div class="tags">
-      <span class="tag" data-ar="التقارير المالية (IFRS)" data-en="Financial Reporting (IFRS)">التقارير المالية (IFRS)</span>
-      <span class="tag" data-ar="النمذجة والتقييم المالي" data-en="Financial Modeling & Valuation">النمذجة والتقييم المالي</span>
-      <span class="tag" data-ar="التخطيط والتحليل المالي (FP&A)" data-en="Financial Planning & Analysis (FP&A)">التخطيط والتحليل المالي (FP&A)</span>
-      <span class="tag" data-ar="Excel المتقدم وتحليل البيانات" data-en="Advanced Excel & Data Analysis">Excel المتقدم وتحليل البيانات</span>
-      <span class="tag">Odoo 17 / 18 / 19 ERP</span>
-      <span class="tag">Falcon Pro</span>
-      <span class="tag" data-ar="العهد النقدية والتحصيل ورواتب WPS" data-en="Petty Cash, Collections & WPS">العهد النقدية والتحصيل ورواتب WPS</span>
-    </div>
-    <p style="margin-top:14px;"><strong data-ar="المهارات الشخصية:" data-en="Soft Skills:">المهارات الشخصية:</strong></p>
-    <div class="tags">
-      <span class="tag soft" data-ar="الدقة وتحمل المسؤولية" data-en="Responsible & Accurate">الدقة وتحمل المسؤولية</span>
-      <span class="tag soft" data-ar="التواصل وخدمة العملاء" data-en="Communication & Customer Service">التواصل وخدمة العملاء</span>
-      <span class="tag soft" data-ar="التفاوض والإشراف والتفويض" data-en="Negotiation, Supervision & Delegation">التفاوض والإشراف والتفويض</span>
-      <span class="tag soft" data-ar="العمل تحت الضغط والالتزام بالمواعيد" data-en="Working Under Pressure & Deadlines">العمل تحت الضغط والالتزام بالمواعيد</span>
-      <span class="tag soft" data-ar="العمل الجماعي وبناء العلاقات" data-en="Teamwork & Relationship Building">العمل الجماعي وبناء العلاقات</span>
-      <span class="tag soft" data-ar="التفكير الاستراتيجي والتحليلي" data-en="Strategic Thinking & Analysis">التفكير الاستراتيجي والتحليلي</span>
-    </div>
-    <p style="margin-top:14px;"><strong data-ar="اللغات: " data-en="Languages: ">اللغات: </strong><span data-ar="العربية (اللغة الأم - ممتاز) | الإنجليزية (جيد جداً تحدثاً وكتابة)" data-en="Arabic (Native - Excellent) | English (Very Good - Oral & Written)">العربية (اللغة الأم - ممتاز) | الإنجليزية (جيد جداً تحدثاً وكتابة)</span></p>
-  </section>
+  <section id="experience" class="sec alt">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="ar">الخبرة العملية</span><span class="en">Work experience</span></h2>
+      
+<article class="employer">
+  <header class="employer-head">
+    <h3>ROADCO Transport LLC</h3>
+    <p><span class="ar">مصفح، أبوظبي</span><span class="en">Mussafah, Abu Dhabi</span></p>
+    <p class="span"><span class="ar">11/2022 – الآن</span><span class="en">11/2022 – Present</span></p>
+  </header>
+  <div class="roles">
+    
+<div class="role">
+  <div class="when"><span class="ar">10/2024 – الآن</span><span class="en">10/2024 – Present</span></div>
+  <div class="role-body">
+    <h4><span class="ar">محاسب</span><span class="en">Accountant</span></h4>
+    <ul><li><span class="ar">ترحيل كافة المعاملات المالية وإعداد ميزان المراجعة والميزانية العمومية وقائمة الدخل والتدفقات النقدية.</span><span class="en">Post all financial transactions and prepare the trial balance, balance sheet, income statement and cash flow statement.</span></li><li><span class="ar">إصدار فواتير العملاء وإعداد تقارير الأرباح والخسائر الشهرية لكل شاحنة.</span><span class="en">Issue client invoices and prepare monthly profit and loss summary reports per truck.</span></li><li><span class="ar">متابعة العهد النقدية لدى الموظفين وتحصيل المستحقات والأرصدة القائمة.</span><span class="en">Track petty cash held by employees and follow up collections and outstanding balances.</span></li><li><span class="ar">العمل على نظام Odoo 18 ERP ومتابعة الشاحنات ووقود الديزل في الخزانات عبر نظام GPS.</span><span class="en">Work on Odoo ERP (Odoo 18) and track trucks and diesel fuel in tanks through the GPS system.</span></li><li><span class="ar">متابعة لوجستيات الرحلات المحلية والدولية وإدارة ديون ومخالفات السائقين عبر لوحة تحكم Excel.</span><span class="en">Follow up logistics for international and local trips; maintain and track driver debts and fines through an Excel dashboard.</span></li></ul>
+  </div>
 </div>
+    
+<div class="role">
+  <div class="when"><span class="ar">11/2022 – 10/2024</span><span class="en">11/2022 – 10/2024</span></div>
+  <div class="role-body">
+    <h4><span class="ar">محاسب مساعد</span><span class="en">Assistant Accountant</span></h4>
+    <ul><li><span class="ar">تسجيل القيود اليومية (المدين والدائن) ودعم إقفال الحسابات الشهرية.</span><span class="en">Recorded daily financial transactions, posted debits and credits and supported month-end closing.</span></li><li><span class="ar">إعداد فواتير العملاء وتقارير الأرباح والخسائر الشهرية للشاحنات.</span><span class="en">Prepared client invoices and monthly truck profit and loss summary reports.</span></li><li><span class="ar">متابعة العهد النقدية ودعم مراقبة الوقود عبر GPS ومتابعة حركة الرحلات.</span><span class="en">Tracked petty cash and supported GPS and diesel fuel monitoring and trip logistics follow-up.</span></li></ul>
+  </div>
+</div>
+  </div>
+</article>
+<article class="employer">
+  <header class="employer-head">
+    <h3><span class="ar">خط الإمارات الدولية لإدارة العقارات</span><span class="en">Emirates Line International Real Estate Management</span></h3>
+    <p><span class="ar">أبوظبي</span><span class="en">Abu Dhabi</span></p>
+    <p class="span">06/2019 – 09/2022</p>
+  </header>
+  <div class="roles">
+    
+<div class="role">
+  <div class="when"><span class="ar">06/2021 – 09/2022</span><span class="en">06/2021 – 09/2022</span></div>
+  <div class="role-body">
+    <h4><span class="ar">محاسب</span><span class="en">Accountant</span></h4>
+    <ul><li><span class="ar">إدارة كافة المعاملات المالية والقيود المحاسبية وإعداد القوائم المالية.</span><span class="en">Managed all financial transactions, posted debits and credits and produced financial statements.</span></li><li><span class="ar">مراقبة وتعويض صندوق النقدية (Petty Cash) وإعداد التقرير الشهري له.</span><span class="en">Monitored and replenished the petty cash fund and prepared a monthly petty cash summary report.</span></li><li><span class="ar">متابعة التحصيل من العملاء وإيداع رواتب الموظفين والعمال عبر نظام حماية الأجور (WPS).</span><span class="en">Followed up collections with clients and deposited employee and worker salaries through the Wage Protection System (WPS).</span></li><li><span class="ar">العمل على برنامج Falcon Pro العقاري والمساهمة في تحسين أداء الأعمال وزيادة الإيرادات بنسبة 38% مقارنة بالعام السابق.</span><span class="en">Worked on Falcon Pro real estate software and contributed to improving business performance by 38% and increasing revenue compared to the previous financial year.</span></li></ul>
+  </div>
+</div>
+    
+<div class="role">
+  <div class="when"><span class="ar">06/2019 – 06/2021</span><span class="en">06/2019 – 06/2021</span></div>
+  <div class="role-body">
+    <h4><span class="ar">كاتب حسابات</span><span class="en">Accounting Clerk</span></h4>
+    <ul><li><span class="ar">تسجيل المعاملات المالية وأرشفة نسخ الفواتير ودعم إدارة صندوق النقدية.</span><span class="en">Recorded financial transactions, scanned and filed copies of invoices and supported the petty cash fund.</span></li><li><span class="ar">مساعدة فريق المحاسبة في متابعة التحصيلات والمهام المحاسبية اليومية.</span><span class="en">Assisted the accounting team with collections follow-up and daily accounting tasks.</span></li></ul>
+  </div>
+</div>
+  </div>
+</article>
 
-<footer data-ar="© 2026 أحمد محمد ماهر - جميع الحقوق محفوظة" data-en="© 2026 Ahmed Mohamed Maher - All Rights Reserved">
-  © 2026 أحمد محمد ماهر - جميع الحقوق محفوظة
-</footer>
+      <div class="highlights">
+        <article>
+          <h3><span class="ar">مشروع: نظام متابعة ديون ومخالفات السائقين (Excel)</span><span class="en">Project: Driver debts and fines tracker (Excel)</span></h3>
+          <p><span class="ar">ملف Excel متكامل يضم لوحة ملخص الديون وصفحة ملخص السائقين المرتبطة بها، لعرض وطباعة مديونية أي سائق بنقرة واحدة.</span><span class="en">An Excel workbook with a debt summary dashboard and a linked drivers summary sheet, so any driver's debts can be displayed and printed with one click.</span></p>
+        </article>
+        <article>
+          <h3><span class="ar">تكريم: شهادة شكر وتقدير (07/2021)</span><span class="en">Recognition: Certificate of Appreciation (07/2021)</span></h3>
+          <p><span class="ar">من خط الإمارات الدولية لإدارة العقارات، تقديراً للمساهمة الإيجابية في مبادرة تطوير الأداء وجودة العمل.</span><span class="en">From Emirates Line International Real Estate Management, for a positive contribution to the initiative to improve performance and work quality.</span></p>
+          <button class="link-btn" type="button" data-open="appreciation"><span class="ar">عرض الشهادة</span><span class="en">View the certificate</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates" class="sec">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="ar">الشهادات والوثائق</span><span class="en">Certificates and documents</span></h2>
+      <p class="sec-note"><span class="ar">اضغط على أي وثيقة لعرضها بالحجم الكامل وتحميل نسخة PDF منها.</span><span class="en">Select any document to view it in full size and download the PDF.</span></p>
+
+      <div class="filters" role="group" aria-label="Filter">
+        <button type="button" class="on" data-filter="all" aria-pressed="true"><span class="ar">الكل</span><span class="en">All</span></button>
+        <button type="button" data-filter="pro" aria-pressed="false"><span class="ar">الشهادات المهنية</span><span class="en">Professional certifications</span></button>
+        <button type="button" data-filter="course" aria-pressed="false"><span class="ar">الدورات</span><span class="en">Courses</span></button>
+        <button type="button" data-filter="records" aria-pressed="false"><span class="ar">التعليم والخبرة والتقدير</span><span class="en">Education, experience and recognition</span></button>
+      </div>
+
+      <div class="cert-grid" id="certGrid">
+<a class="cert" href="certs/full/fmva-1.jpg" data-id="fmva" data-cat="pro">
+  <span class="thumb"><img src="certs/thumb/fmva-1.jpg" alt=""></span>
+  <span class="cert-title"><span class="ar">محلل النمذجة المالية والتقييم (FMVA)</span><span class="en">Financial Modeling & Valuation Analyst (FMVA)</span></span>
+  <span class="cert-org"><span class="ar">معهد التمويل المؤسسي (CFI)</span><span class="en">Corporate Finance Institute (CFI)</span></span>
+  <span class="cert-meta"><span class="date"><span class="ar">2 أغسطس 2026</span><span class="en">2 Aug 2026</span></span><span class="ref" dir="ltr">190406039</span></span>
+  
+</a>
+
+<a class="cert" href="certs/full/fpap-1.jpg" data-id="fpap" data-cat="pro">
+  <span class="thumb"><img src="certs/thumb/fpap-1.jpg" alt=""></span>
+  <span class="cert-title"><span class="ar">أخصائي التخطيط والتحليل المالي (FPAP)</span><span class="en">Financial Planning & Analysis Professional (FPAP)</span></span>
+  <span class="cert-org"><span class="ar">معهد التمويل المؤسسي (CFI)</span><span class="en">Corporate Finance Institute (CFI)</span></span>
+  <span class="cert-meta"><span class="date"><span class="ar">15 يوليو 2026</span><span class="en">15 Jul 2026</span></span><span class="ref" dir="ltr">188898839</span></span>
+  
+</a>
+
+<a class="cert" href="certs/full/odoo19-1.jpg" data-id="odoo19" data-cat="pro">
+  <span class="thumb"><img src="certs/thumb/odoo19-1.jpg" alt=""></span>
+  <span class="cert-title"><span class="ar">شهادة Odoo 19 الوظيفية</span><span class="en">Odoo 19 Functional Certification</span></span>
+  <span class="cert-org"><span class="ar">Odoo S.A.</span><span class="en">Odoo S.A.</span></span>
+  <span class="cert-meta"><span class="date"><span class="ar">23 يونيو 2026</span><span class="en">23 Jun 2026</span></span><span class="ref" dir="ltr">0001154209</span></span>
+  
+</a>
+
+<a class="cert" href="certs/full/ifrs-1.jpg" data-id="ifrs" data-cat="pro">
+  <span class="thumb"><img src="certs/thumb/ifrs-1.jpg" alt=""></span>
+  <span class="cert-title"><span class="ar">الشهادة الدولية في التقارير المالية (IFRS)</span><span class="en">Certificate in International Financial Reporting (IFRS)</span></span>
+  <span class="cert-org"><span class="ar">جمعية المحاسبين القانونيين المعتمدين (ACCA)</span><span class="en">ACCA</span></span>
+  <span class="cert-meta"><span class="date"><span class="ar">24 أكتوبر 2023</span><span class="en">24 Oct 2023</span></span><span class="ref" dir="ltr">1114952 / 961600</span></span>
+  
+</a>
+
+<a class="cert" href="certs/full/cfi-excel-1.jpg" data-id="cfi-excel" data-cat="course">
+  <span class="thumb"><img src="certs/thumb/cfi-excel-1.jpg" alt=""></span>
+  <span class="cert-title"><span class="ar">أساسيات تحليل البيانات في Excel</span><span class="en">Fundamentals of Data Analysis in Excel</span></span>
+  <span class="cert-org"><span class="ar">معهد التمويل المؤسسي (CFI)</span><span class="en">Corporate Finance Institute (CFI)</span></span>
+  <span class="cert-meta"><span class="date"><span class="ar">12 أكتوبر 2023</span><span class="en">12 Oct 2023</span></span><span class="ref" dir="ltr">18109489</span></span>
+  <span class="note"><span class="ar">4.5 ساعة معتمدة (CPE)</span><span class="en">4.5 CPE credits</span></span>
+</a>
+
+<a class="cert" href="certs/full/coursera-1.jpg" data-id="coursera" data-cat="course">
+  <span class="thumb"><img src="certs/thumb/coursera-1.jpg" alt=""></span>
+  <span class="cert-title"><span class="ar">إنشاء قائمة مالية باستخدام Microsoft Excel</span><span class="en">Create a Financial Statement using Microsoft Excel</span></span>
+  <span class="cert-org"><span class="ar">Coursera Project Network</span><span class="en">Coursera Project Network</span></span>
+  <span class="cert-meta"><span class="date"><span class="ar">28 أبريل 2023</span><span class="en">28 Apr 2023</span></span></span>
+  
+</a>
+
+<a class="cert" href="certs/full/degree-1.jpg" data-id="degree" data-cat="records">
+  <span class="thumb"><img src="certs/thumb/degree-1.jpg" alt=""></span>
+  <span class="cert-title"><span class="ar">بكالوريوس التجارة (المحاسبة): شهادة مؤقتة</span><span class="en">Bachelor of Commerce (Accounting): provisional certificate</span></span>
+  <span class="cert-org"><span class="ar">المعهد العالي للإدارة والحاسب الآلي، مصر</span><span class="en">High Institute for Management and Computer, Egypt</span></span>
+  <span class="cert-meta"><span class="date"><span class="ar">2018</span><span class="en">2018</span></span></span>
+  
+</a>
+
+<a class="cert" href="certs/full/experience-letter-1.jpg" data-id="experience-letter" data-cat="records">
+  <span class="thumb"><img src="certs/thumb/experience-letter-1.jpg" alt=""></span>
+  <span class="cert-title"><span class="ar">خطاب خبرة من وزارة الموارد البشرية والتوطين</span><span class="en">Experience letter, Ministry of Human Resources and Emiratisation</span></span>
+  <span class="cert-org"><span class="ar">وزارة الموارد البشرية والتوطين، الإمارات</span><span class="en">Ministry of Human Resources and Emiratisation, UAE</span></span>
+  <span class="cert-meta"><span class="date"><span class="ar">29 يونيو 2026</span><span class="en">29 Jun 2026</span></span><span class="ref" dir="ltr">RP245955290AE</span></span>
+  <span class="note"><span class="ar">تم إخفاء رقم جواز السفر</span><span class="en">Passport number hidden</span></span>
+</a>
+
+<a class="cert" href="certs/full/appreciation-1.jpg" data-id="appreciation" data-cat="records">
+  <span class="thumb"><img src="certs/thumb/appreciation-1.jpg" alt=""></span>
+  <span class="cert-title"><span class="ar">شهادة شكر وتقدير</span><span class="en">Certificate of Appreciation</span></span>
+  <span class="cert-org"><span class="ar">خط الإمارات الدولية لإدارة العقارات</span><span class="en">Emirates Line International Real Estate Management</span></span>
+  <span class="cert-meta"><span class="date"><span class="ar">7 يوليو 2021</span><span class="en">7 Jul 2021</span></span></span>
+  
+</a>
+      </div>
+
+      <p class="more-courses"><span class="ar">دورات أخرى، والشهادات متاحة عند الطلب: المالية والمحاسبة، المعهد الدولي لإدارة الأعمال (06/2022)، ومهارات Excel للمحترفين، معهد التمويل المؤسسي (08/2026).</span><span class="en">Other courses, certificates available on request: Finance and Accounting, International Business Management Institute (06/2022), and Excel Skills for Professionals, Corporate Finance Institute (08/2026).</span></p>
+    </div>
+  </section>
+
+  <section id="education" class="sec alt">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="ar">التعليم</span><span class="en">Education</span></h2>
+      <div class="edu">
+        <div>
+          <h3><span class="ar">بكالوريوس التجارة (شعبة المحاسبة)</span><span class="en">Bachelor's degree in Commerce (Accounting)</span></h3>
+          <p><span class="ar">المعهد العالي للإدارة والحاسب الآلي، مصر</span><span class="en">High Institute for Management and Computer, Egypt</span></p>
+        </div>
+        <p class="edu-meta"><span class="ar">التخرج: 2018 | التقدير: جيد جداً (81.18%)</span><span class="en">Graduated 2018 | Grade: Very Good (81.18%)</span></p>
+        <button class="link-btn" type="button" data-open="degree"><span class="ar">عرض الشهادة</span><span class="en">View the certificate</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="sec">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="ar">المهارات واللغات</span><span class="en">Skills and languages</span></h2>
+      <div class="skills-grid">
+        <div><h3><span class="ar">المهارات المهنية والتقنية</span><span class="en">Hard skills</span></h3><ul class="plain"><li><span class="ar">التقارير المالية (IFRS)</span><span class="en">Financial Reporting (IFRS)</span></li><li><span class="ar">النمذجة والتقييم المالي</span><span class="en">Financial Modeling and Valuation</span></li><li><span class="ar">التخطيط والتحليل المالي (FP&amp;A)</span><span class="en">Financial Planning and Analysis (FP&amp;A)</span></li><li><span class="ar">Excel المتقدم وتحليل البيانات</span><span class="en">Advanced Excel and Data Analysis</span></li><li><span class="ar">أنظمة ERP: Odoo وFalcon Pro</span><span class="en">ERP systems: Odoo and Falcon Pro</span></li><li><span class="ar">العهد النقدية والتحصيل ومعالجة الرواتب عبر WPS</span><span class="en">Petty Cash, Collections and WPS Salary Processing</span></li></ul></div>
+        <div><h3><span class="ar">المهارات الشخصية</span><span class="en">Soft skills</span></h3><ul class="plain"><li><span class="ar">الدقة وتحمل المسؤولية</span><span class="en">Responsible and Accurate</span></li><li><span class="ar">التواصل وخدمة العملاء</span><span class="en">Communication and Customer Service</span></li><li><span class="ar">التفاوض والإشراف والتفويض</span><span class="en">Negotiation, Supervision and Delegation</span></li><li><span class="ar">العمل تحت الضغط والمواعيد النهائية الصارمة</span><span class="en">Working Under Pressure and Strict Deadlines</span></li><li><span class="ar">العمل الجماعي وبناء العلاقات</span><span class="en">Teamwork and Relationship Building</span></li><li><span class="ar">التفكير الاستراتيجي والتحليلي</span><span class="en">Strategic Thinking and Analysis</span></li></ul></div>
+        <div><h3><span class="ar">اللغات</span><span class="en">Languages</span></h3>
+          <ul class="plain">
+            <li><span class="ar">العربية: اللغة الأم</span><span class="en">Arabic: native</span></li>
+            <li><span class="ar">الإنجليزية: جيد جداً، تحدثاً وكتابة</span><span class="en">English: very good, spoken and written</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section id="contact" class="band">
+  <div class="wrap band-inner">
+    <div>
+      <h2><span class="ar">متاح لفرصة محاسبية أو مالية</span><span class="en">Open to an accounting or finance role</span></h2>
+      <p><span class="ar">أبوظبي، الإمارات العربية المتحدة</span><span class="en">Abu Dhabi, United Arab Emirates</span></p>
+    </div>
+    <div class="band-contact">
+      <a href="tel:+971545433502" dir="ltr">+971 54 543 3502</a>
+      <a href="mailto:ahmedmohamed0980@gmail.com" dir="ltr">ahmedmohamed0980@gmail.com</a>
+      <a href="https://wa.me/971545433502" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot"><div class="wrap"><span class="ar">© 2026 أحمد محمد ماهر. جميع الحقوق محفوظة.</span><span class="en">© 2026 Ahmed Mohamed Maher. All rights reserved.</span></div></footer>
+
+<dialog id="viewer" aria-labelledby="v-title">
+  <div class="v-head">
+    <div>
+      <h2 id="v-title"></h2>
+      <p id="v-meta"></p>
+    </div>
+    <button type="button" id="v-close" class="v-close" aria-label="Close">×</button>
+  </div>
+  <div class="v-pages" id="v-pages"></div>
+  <div class="v-stage" id="v-stage"><img id="v-img" alt=""></div>
+  <div class="v-foot">
+    <div class="v-nav">
+      <button type="button" id="v-prev" class="btn sm"></button>
+      <button type="button" id="v-next" class="btn sm"></button>
+    </div>
+    <div class="v-links">
+      <a id="v-open" class="btn sm" target="_blank" rel="noopener"></a>
+      <a id="v-pdf" class="btn sm primary" download></a>
+    </div>
+  </div>
+</dialog>
 
 <script>
-  let currentLang = 'ar';
-  function toggleLang() {
-    currentLang = currentLang === 'ar' ? 'en' : 'ar';
-    document.documentElement.lang = currentLang;
-    document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-    document.getElementById('langBtn').textContent = currentLang === 'ar' ? 'English' : 'عربي';
-    document.querySelectorAll('[data-ar]').forEach(el => {
-      el.textContent = el.getAttribute('data-' + currentLang);
-    });
+(function(){
+  var root=document.documentElement;
+  var CERTS=[{"id": "fmva", "cat": "pro", "pages": 1, "pdf": true, "ar": "محلل النمذجة المالية والتقييم (FMVA)", "en": "Financial Modeling & Valuation Analyst (FMVA)", "org_ar": "معهد التمويل المؤسسي (CFI)", "org_en": "Corporate Finance Institute (CFI)", "date_ar": "2 أغسطس 2026", "date_en": "2 Aug 2026", "ref": "190406039"}, {"id": "fpap", "cat": "pro", "pages": 1, "pdf": true, "ar": "أخصائي التخطيط والتحليل المالي (FPAP)", "en": "Financial Planning & Analysis Professional (FPAP)", "org_ar": "معهد التمويل المؤسسي (CFI)", "org_en": "Corporate Finance Institute (CFI)", "date_ar": "15 يوليو 2026", "date_en": "15 Jul 2026", "ref": "188898839"}, {"id": "odoo19", "cat": "pro", "pages": 1, "pdf": true, "ar": "شهادة Odoo 19 الوظيفية", "en": "Odoo 19 Functional Certification", "org_ar": "Odoo S.A.", "org_en": "Odoo S.A.", "date_ar": "23 يونيو 2026", "date_en": "23 Jun 2026", "ref": "0001154209"}, {"id": "ifrs", "cat": "pro", "pages": 1, "pdf": true, "ar": "الشهادة الدولية في التقارير المالية (IFRS)", "en": "Certificate in International Financial Reporting (IFRS)", "org_ar": "جمعية المحاسبين القانونيين المعتمدين (ACCA)", "org_en": "ACCA", "date_ar": "24 أكتوبر 2023", "date_en": "24 Oct 2023", "ref": "1114952 / 961600"}, {"id": "cfi-excel", "cat": "course", "pages": 1, "pdf": true, "ar": "أساسيات تحليل البيانات في Excel", "en": "Fundamentals of Data Analysis in Excel", "org_ar": "معهد التمويل المؤسسي (CFI)", "org_en": "Corporate Finance Institute (CFI)", "date_ar": "12 أكتوبر 2023", "date_en": "12 Oct 2023", "ref": "18109489", "note_ar": "4.5 ساعة معتمدة (CPE)", "note_en": "4.5 CPE credits"}, {"id": "coursera", "cat": "course", "pages": 1, "pdf": true, "ar": "إنشاء قائمة مالية باستخدام Microsoft Excel", "en": "Create a Financial Statement using Microsoft Excel", "org_ar": "Coursera Project Network", "org_en": "Coursera Project Network", "date_ar": "28 أبريل 2023", "date_en": "28 Apr 2023", "ref": ""}, {"id": "degree", "cat": "records", "pages": 2, "pdf": true, "ar": "بكالوريوس التجارة (المحاسبة): شهادة مؤقتة", "en": "Bachelor of Commerce (Accounting): provisional certificate", "org_ar": "المعهد العالي للإدارة والحاسب الآلي، مصر", "org_en": "High Institute for Management and Computer, Egypt", "date_ar": "2018", "date_en": "2018", "ref": "", "pages_ar": ["الشهادة", "التصديقات"], "pages_en": ["Certificate", "Attestations"]}, {"id": "experience-letter", "cat": "records", "pages": 1, "pdf": false, "ar": "خطاب خبرة من وزارة الموارد البشرية والتوطين", "en": "Experience letter, Ministry of Human Resources and Emiratisation", "org_ar": "وزارة الموارد البشرية والتوطين، الإمارات", "org_en": "Ministry of Human Resources and Emiratisation, UAE", "date_ar": "29 يونيو 2026", "date_en": "29 Jun 2026", "ref": "RP245955290AE", "note_ar": "تم إخفاء رقم جواز السفر", "note_en": "Passport number hidden"}, {"id": "appreciation", "cat": "records", "pages": 1, "pdf": true, "ar": "شهادة شكر وتقدير", "en": "Certificate of Appreciation", "org_ar": "خط الإمارات الدولية لإدارة العقارات", "org_en": "Emirates Line International Real Estate Management", "date_ar": "7 يوليو 2021", "date_en": "7 Jul 2021", "ref": ""}];
+  var UI={
+    ar:{title:"أحمد محمد ماهر | محاسب",close:"إغلاق",prev:"السابق",next:"التالي",pdf:"تحميل PDF",open:"فتح الصورة بالحجم الكامل",page:"الصفحة"},
+    en:{title:"Ahmed Mohamed Maher | Accountant",close:"Close",prev:"Previous",next:"Next",pdf:"Download PDF",open:"Open full-size image",page:"Page"}
+  };
+  var lang="ar";
+  try{var q=new URLSearchParams(location.search).get("lang");var s=localStorage.getItem("lang");lang=(q==="en"||q==="ar")?q:(s==="en"||s==="ar"?s:"ar")}catch(e){}
+  function setLang(l){
+    lang=l;root.lang=l;root.dir=l==="ar"?"rtl":"ltr";document.title=UI[l].title;
+    try{localStorage.setItem("lang",l)}catch(e){}
+    document.getElementById("v-close").setAttribute("aria-label",UI[l].close);
+    if(dlg.open)render();
   }
+  var dlg=document.getElementById("viewer");
+  document.getElementById("lang").addEventListener("click",function(){setLang(lang==="ar"?"en":"ar")});
+
+  /* filter */
+  var cards=[].slice.call(document.querySelectorAll(".cert"));
+  [].forEach.call(document.querySelectorAll("[data-filter]"),function(b){
+    b.addEventListener("click",function(){
+      var f=b.getAttribute("data-filter");
+      [].forEach.call(document.querySelectorAll("[data-filter]"),function(x){var on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)});
+      cards.forEach(function(c){c.hidden=!(f==="all"||c.getAttribute("data-cat")===f)});
+    });
+  });
+
+  /* viewer */
+  var cur=null,page=1;
+  function visible(){return cards.filter(function(c){return !c.hidden}).map(function(c){return c.getAttribute("data-id")})}
+  function find(id){return CERTS.filter(function(c){return c.id===id})[0]}
+  function render(){
+    var c=find(cur),u=UI[lang],L=lang;
+    document.getElementById("v-title").textContent=c[L];
+    document.getElementById("v-meta").textContent=[c["org_"+L],c["date_"+L]].filter(Boolean).join(" | ");
+    var img=document.getElementById("v-img");img.src="certs/full/"+c.id+"-"+page+".jpg";img.alt=c[L];
+    var pg=document.getElementById("v-pages");pg.innerHTML="";
+    if(c.pages>1){for(var i=1;i<=c.pages;i++){(function(n){var b=document.createElement("button");b.type="button";b.textContent=u.page+" "+n+": "+c["pages_"+L][n-1];if(n===page)b.className="on";b.onclick=function(){page=n;render()};pg.appendChild(b)})(i)}}
+    document.getElementById("v-stage").scrollTop=0;
+    var o=document.getElementById("v-open");o.href=img.getAttribute("src");o.textContent=u.open;
+    var p=document.getElementById("v-pdf");if(c.pdf){p.hidden=false;p.href="certs/pdf/"+c.id+".pdf";p.textContent=u.pdf}else{p.hidden=true}
+    document.getElementById("v-prev").textContent=u.prev;document.getElementById("v-next").textContent=u.next;
+  }
+  function show(id,n){cur=id;page=n||1;if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}render()}
+  function step(d){var v=visible();var i=v.indexOf(cur);if(i<0)v=CERTS.map(function(c){return c.id}),i=v.indexOf(cur);cur=v[(i+d+v.length)%v.length];page=1;render()}
+  cards.forEach(function(c){c.addEventListener("click",function(e){e.preventDefault();show(c.getAttribute("data-id"))})});
+  [].forEach.call(document.querySelectorAll("[data-open]"),function(b){b.addEventListener("click",function(){show(b.getAttribute("data-open"))})});
+  document.getElementById("v-close").addEventListener("click",function(){dlg.close()});
+  document.getElementById("v-prev").addEventListener("click",function(){step(-1)});
+  document.getElementById("v-next").addEventListener("click",function(){step(1)});
+  dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
+  document.addEventListener("keydown",function(e){if(!dlg.open)return;var rtl=root.dir==="rtl";if(e.key==="ArrowRight")step(rtl?-1:1);if(e.key==="ArrowLeft")step(rtl?1:-1)});
+
+  /* active nav link */
+  var links=[].slice.call(document.querySelectorAll(".nav-links a"));
+  if("IntersectionObserver" in window){
+    var secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.classList.toggle("active",a.getAttribute("href")==="#"+en.target.id)})}})},{rootMargin:"-40% 0px -55% 0px"});
+    secs.forEach(function(s){if(s)io.observe(s)});
+  }
+  setLang(lang);
+})();
 </script>
 </body>
 </html>
