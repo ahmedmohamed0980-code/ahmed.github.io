@@ -1,381 +1,192 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>أحمد محمد | محاسب - Ahmed Mohamed | Accountant</title>
-    <!-- تم إصلاح رابط الخط -->
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-color: #f4f6f9;
-            --primary-color: #3b597b;
-            --secondary-color: #4a5568;
-            --accent-color: #5a7b9c;
-            --text-main: #2d3748;
-            --text-muted: #718096;
-            --card-bg: #ffffff;
-        }
-
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-
-        body {
-            font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
-            background: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.6;
-        }
-
-        header {
-            background-color: var(--primary-color);
-            color: white;
-            padding: 50px 20px;
-            text-align: center;
-            position: relative;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-        }
-
-        header h1 { font-size: 2.8rem; font-weight: 700; margin-bottom: 8px; }
-        header .subtitle { font-size: 1.4rem; opacity: 0.9; font-weight: 300; }
-
-        .lang-btn {
-            position: absolute; top: 25px; left: 25px;
-            background: transparent; color: white; border: 2px solid white;
-            padding: 8px 20px; border-radius: 30px; cursor: pointer;
-            font-weight: 600; font-family: inherit; transition: all 0.3s;
-        }
-
-        .lang-btn:hover { background: white; color: var(--primary-color); }
-        html[dir="ltr"] .lang-btn { left: auto; right: 25px; }
-
-        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; display: grid; gap: 30px; }
-
-        .section-card {
-            background: var(--card-bg); border-radius: 12px; padding: 30px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
-            border-right: 5px solid var(--primary-color);
-        }
-
-        html[dir="ltr"] .section-card { border-right: none; border-left: 5px solid var(--primary-color); }
-
-        .section-card h2 {
-            font-size: 1.5rem; color: var(--primary-color); margin-bottom: 20px;
-            display: flex; align-items: center; gap: 10px; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px;
-        }
-
-        .grid-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; }
-        .info-item { background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid #edf2f7; }
-        .info-item strong { color: var(--primary-color); display: block; margin-bottom: 4px; }
-
-        .job-block { margin-bottom: 25px; }
-        .job-block:last-child { margin-bottom: 0; }
-        .job-title { font-weight: 700; color: var(--primary-color); font-size: 1.2rem; }
-        .job-company { color: var(--text-muted); font-size: 1rem; font-weight: 600; margin: 2px 0; }
-        .job-date { font-size: 0.9rem; color: var(--accent-color); font-weight: 600; margin-bottom: 8px; }
-        
-        ul { padding-right: 20px; padding-left: 0; margin-top: 8px; }
-        html[dir="ltr"] ul { padding-left: 20px; padding-right: 0; }
-        li { margin-bottom: 6px; color: var(--text-main); font-size: 0.95rem; }
-
-        .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-        .course-card { background: #f8fafc; border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; }
-        .course-name { font-weight: 700; color: var(--primary-color); }
-        .course-meta { font-size: 0.9rem; color: var(--text-muted); margin-top: 4px; }
-
-        .tags-container { display: flex; flex-wrap: wrap; gap: 10px; }
-        .tag { background: #f1f5f9; color: var(--secondary-color); padding: 6px 14px; border-radius: 20px; font-size: 0.9rem; font-weight: 600; }
-
-        footer {
-            background-color: var(--primary-color); color: #e2e8f0;
-            padding: 30px 20px; text-align: center; margin-top: 60px;
-            font-size: 0.95rem;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أحمد محمد ماهر | محاسب - Ahmed Mohamed Maher | Accountant</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root { --bg:#f4f6f9; --primary:#0b397b; --secondary:#4a5568; --accent:#1a73e8; --text:#1e293b; --muted:#64748b; --card:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Cairo','Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    header { background:var(--primary); color:#fff; padding:45px 20px; text-align:center; position:relative; }
+    header h1 { font-size:2.1rem; font-weight:700; margin-bottom:6px; }
+    .subtitle { font-size:1.2rem; opacity:0.9; margin-bottom:18px; }
+    .top-actions { position:absolute; top:20px; left:20px; display:flex; gap:10px; }
+    html[dir="ltr"] .top-actions { left:auto; right:20px; }
+    .btn { background:transparent; color:#fff; border:1.5px solid #fff; padding:6px 16px; border-radius:20px; cursor:pointer; font-weight:600; font-family:inherit; text-decoration:none; font-size:0.9rem; transition:0.3s; }
+    .btn:hover { background:#fff; color:var(--primary); }
+    .contact-bar { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:12px; }
+    .contact-bar a { background:rgba(255,255,255,0.14); color:#fff; padding:6px 14px; border-radius:18px; text-decoration:none; font-size:0.9rem; }
+    .contact-bar a:hover { background:rgba(255,255,255,0.28); }
+    .container { max-width:1050px; margin:25px auto; padding:0 20px; display:grid; gap:22px; }
+    .card { background:var(--card); padding:24px; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,0.04); }
+    .card h2 { color:var(--primary); font-size:1.3rem; margin-bottom:15px; border-bottom:2px solid #e2e8f0; padding-bottom:8px; }
+    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; }
+    .info-item span { font-weight:700; color:var(--secondary); }
+    .exp-item { margin-bottom:20px; border-right:3px solid var(--accent); padding-right:14px; }
+    html[dir="ltr"] .exp-item { border-right:none; border-left:3px solid var(--accent); padding-right:0; padding-left:14px; }
+    .exp-item:last-child { margin-bottom:0; }
+    .exp-title { font-weight:700; font-size:1.08rem; color:var(--text); }
+    .exp-meta { color:var(--muted); font-size:0.9rem; margin-bottom:8px; font-weight:600; }
+    ul { padding-right:20px; }
+    html[dir="ltr"] ul { padding-right:0; padding-left:20px; }
+    li { margin-bottom:5px; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+    .tag { background:#e8f0fe; color:var(--primary); padding:6px 13px; border-radius:16px; font-size:0.88rem; font-weight:600; }
+    .tag.soft { background:#f1f5f9; color:var(--secondary); }
+    footer { text-align:center; padding:20px; color:var(--muted); font-size:0.9rem; }
+    @media print { .top-actions, .contact-bar { display:none; } body { background:#fff; } .card { box-shadow:none; border:1px solid #ddd; } }
+    @media (max-width:600px) { .top-actions { position:static; justify-content:center; margin-bottom:15px; } header h1 { font-size:1.65rem; } }
+  </style>
 </head>
 <body>
 
-    <header>
-        <button class="lang-btn" onclick="toggleLanguage()">English</button>
-        <div class="header-content">
-            <h1 id="name">أحمد محمد ماهر منير سعد الدين علي</h1>
-            <p class="subtitle" id="title">محاسب</p>
-        </div>
-    </header>
+<header>
+  <div class="top-actions">
+    <button class="btn" onclick="toggleLang()" id="langBtn">English</button>
+    <button class="btn" onclick="window.print()" data-ar="طباعة / PDF" data-en="Print / PDF">طباعة / PDF</button>
+  </div>
+  <h1 data-ar="أحمد محمد ماهر منير" data-en="Ahmed Mohamed Maher Monir">أحمد محمد ماهر منير</h1>
+  <div class="subtitle" data-ar="محاسب | أكثر من 7 سنوات خبرة في الإمارات" data-en="Accountant | 7+ Years UAE Experience">محاسب | أكثر من 7 سنوات خبرة في الإمارات</div>
+  <div class="contact-bar">
+    <a href="tel:+971545433502">📞 +971 54 543 3502</a>
+    <a href="https://wa.me" target="_blank">💬 WhatsApp</a>
+    <a href="mailto:ahmedmohamed0980@gmail.com">✉️ ahmedmohamed0980@gmail.com</a>
+  </div>
+</header>
 
-    <div class="container">
-        
-        <!-- البيانات الشخصية -->
-        <div class="section-card">
-            <h2 id="sec-personal">🆔 البيانات الشخصية والاتصال</h2>
-            <div class="grid-layout">
-                <div class="info-item">
-                    <strong id="lbl-email">البريد الإلكتروني</strong>
-                    <span id="email-value">Ahmedmohamed0980@gmail.com</span>
-                </div>
-                <div class="info-item">
-                    <strong id="lbl-email2">البريد البديل</strong>
-                    <span id="email2-value">Ahmedmahercpa@gmail.com</span>
-                </div>
-                <div class="info-item">
-                    <strong id="lbl-phone">الهاتف</strong>
-                    <span dir="ltr">(+971) 0545433502</span>
-                </div>
-                <div class="info-item">
-                    <strong id="lbl-phone2">الهاتف البديل</strong>
-                    <span dir="ltr">(+20) 01112258114</span>
-                </div>
-                <div class="info-item">
-                    <strong id="lbl-birth">تاريخ الميلاد</strong>
-                    <span>01 إبريل 1997</span>
-                </div>
-            </div>
-        </div>
+<div class="container">
+  <section class="card">
+    <h2 data-ar="🆔 البيانات الشخصية" data-en="🆔 Personal Details">🆔 البيانات الشخصية</h2>
+    <div class="grid-2">
+      <div class="info-item"><span data-ar="الموقع: " data-en="Location: ">الموقع: </span><b data-ar="أبوظبي، الإمارات العربية المتحدة" data-en="Abu Dhabi, UAE">أبوظبي، الإمارات العربية المتحدة</b></div>
+      <div class="info-item"><span data-ar="الجنسية: " data-en="Nationality: ">الجنسية: </span><b data-ar="مصري" data-en="Egyptian">مصري</b></div>
+      <div class="info-item"><span data-ar="تاريخ الميلاد: " data-en="Date of Birth: ">تاريخ الميلاد: </span><b data-ar="01 إبريل 1997" data-en="01 April 1997">01 إبريل 1997</b></div>
+      <div class="info-item"><span data-ar="رخصة القيادة: " data-en="Driving License: ">رخصة القيادة: </span><b data-ar="الإمارات ومصر" data-en="UAE & Egypt">الإمارات ومصر</b></div>
+      <div class="info-item"><span data-ar="هاتف إضافي: " data-en="Secondary Phone: ">هاتف إضافي: </span><b>+20 111 225 8114</b></div>
+    </div>
+  </section>
 
-        <!-- الملخص المهني -->
-        <div class="section-card">
-            <h2 id="sec-profile">👤 الملخص المهني</h2>
-            <p id="txt-profile">محاسب متمرس بخبرة تزيد عن 5 سنوات في المجال المالي والمحاسبي، متخصص في إدارة الحسابات المدينة والدائنة، إعداد التسويات البنكية والجرد الشهري، وإدارة عقود الإيجار بجميع أنواعها. أمتلك خبرة قوية في التعامل مع أنظمة ERP المتقدمة مثل Odoo وبرامج إدارة العقارات، والقدرة على العمل تحت ضغط وتحقيق المواعيد النهائية بدقة وكفاءة.</p>
-        </div>
+  <section class="card">
+    <h2 data-ar="👤 الملخص المهني" data-en="👤 Professional Objective">👤 الملخص المهني</h2>
+    <p data-ar="محاسب بخبرة تزيد عن 7 سنوات في دولة الإمارات في المحاسبة العامة، إعداد التقارير المالية، رقابة العهد النقدية، التحصيل، ومسك الدفاتر عبر أنظمة ERP. حاصل على شهادات معتمدة في معايير التقارير المالية الدولية (IFRS)، والنمذجة والتقييم المالي (FMVA)، والتخطيط والتحليل المالي (FPAP)، وإكسل المتقدم، ونظام Odoo 19، وأسعى لشغل منصب محاسبي أو مالي يتيح لي إضافة قيمة حقيقية والنمو المهني."
+       data-en="Accountant with over 7 years of UAE experience in general accounting, financial reporting, petty cash control, collections and ERP-based bookkeeping. Certified in IFRS, financial modeling and valuation (FMVA), financial planning and analysis (FPAP), advanced Excel and Odoo 19, seeking a challenging accounting or finance position where I can add value and grow.">
+      محاسب بخبرة تزيد عن 7 سنوات في دولة الإمارات في المحاسبة العامة، إعداد التقارير المالية، رقابة العهد النقدية، التحصيل، ومسك الدفاتر عبر أنظمة ERP. حاصل على شهادات معتمدة في معايير التقارير المالية الدولية (IFRS)، والنمذجة والتقييم المالي (FMVA)، والتخطيط والتحليل المالي (FPAP)، وإكسل المتقدم، ونظام Odoo 19، وأسعى لشغل منصب محاسبي أو مالي يتيح لي إضافة قيمة حقيقية والنمو المهني.
+    </p>
+  </section>
 
-        <!-- الخبرة العملية -->
-        <div class="section-card">
-            <h2 id="sec-experience">💼 الخبرة العملية</h2>
-            
-            <!-- الخبرة الأولى (الحالية) -->
-            <div class="job-block">
-                <div class="job-title" id="job1-title">محاسب عام</div>
-                <div class="job-company">ROADCO Transport LLC - أبوظبي</div>
-                <div class="job-date" id="job1-date">نوفمبر 2022 - الحالي</div>
-                <ul id="job1-details">
-                    <li>ترحيل المعاملات المالية إلى الميزانية العمومية وميزان المراجعة وقائمة التدفقات النقدية وقائمة الدخل.</li>
-                    <li>إصدار الفواتير للعملاء ومتابعة الحسابات المدينة.</li>
-                    <li>إعداد تقارير الأرباح والخسائر الشاملة للشاحنات شهرياً وتتبع حركة الوقود والديزل ونظام GPS.</li>
-                    <li>العمل على نظام Odoo 16 ERP المتقدم لإدارة العمليات المالية واللوجستية.</li>
-                </ul>
-            </div>
+  <section class="card">
+    <h2 data-ar="💼 الخبرة العملية" data-en="💼 Work Experience">💼 الخبرة العملية</h2>
 
-            <!-- الخبرة الثانية (السابقة - تم تحديث مهامها بناءً على طلبك) -->
-            <div class="job-block" style="margin-top: 20px;">
-                <div class="job-title" id="job2-title">محاسب</div>
-                <div class="job-company">شركة خط الإمارات الدولية لإدارة العقارات - أبوظبي</div>
-                <div class="job-date" id="job2-date">يناير 2019 - سبتمبر 2022</div>
-                <ul id="job2-details">
-                    <li>إدارة جميع الحسابات من مدين ودائن بشكل كامل.</li>
-                    <li>عمل كشف تسويات بنكية وجرد شهري للمخزون والأصول.</li>
-                    <li>إدارة عقود الإيجار بجميع أنواعها (سكني، تجاري، صناعي) ومتابعة تحصيل الإيجارات.</li>
-                    <li>مراقبة وتعويض صندوق النقدية الاحتياطي (Petty Cash) وإيداع رواتب العمال عبر نظام حماية الأجور (WPS).</li>
-                    <li>العمل على برنامج Falcon Pro المخصص لإدارة العقارات والمجمعات.</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- التعليم -->
-        <div class="section-card">
-            <h2 id="sec-education">🎓 التعليم والأكاديميا</h2>
-            <div class="job-block">
-                <div class="job-title" id="edu-title">بكالوريوس في المحاسبة</div>
-                <div class="job-company" id="edu-school">المعهد العالي للإدارة والحاسب الآلي - كلية التجارة</div>
-                <div class="job-date" id="edu-date">سنة التخرج: 2018</div>
-                <p id="edu-grade"><strong>التقدير العام:</strong> جيد جداً (82%)</p>
-            </div>
-        </div>
-
-        <!-- الكورسات والشهادات -->
-        <div class="section-card">
-            <h2 id="sec-courses">📜 الكورسات والشهادات المهنية</h2>
-            <div class="course-grid">
-                <div class="course-card">
-                    <div class="course-name" id="c1-title">الشهادة الدولية في التقارير المالية (ACCA)</div>
-                    <div class="course-meta">ID: 1114952 / 961600 | 2023</div>
-                </div>
-                <div class="course-card">
-                    <div class="course-name" id="c2-title">إدارة الأعمال المالية والمحاسبة (IBMI)</div>
-                    <div class="course-meta">ID: 558421-165-608-5611 | 2022</div>
-                </div>
-            </div>
-        </div>
-
-        <!-- المهارات -->
-        <div class="section-card">
-            <h2 id="sec-skills">⚡ المهارات الشخصية والمهنية</h2>
-            <div class="tags-container" id="skills-container">
-                <!-- سيتم ملؤها عبر الجافا سكريبت -->
-            </div>
-        </div>
-
+    <div class="exp-item">
+      <div class="exp-title" data-ar="محاسب | ROADCO Transport LLC (مصفح M36) - أبوظبي" data-en="Accountant | ROADCO Transport LLC (Mussafah M36) - Abu Dhabi">محاسب | ROADCO Transport LLC (مصفح M36) - أبوظبي</div>
+      <div class="exp-meta" data-ar="أكتوبر 2024 - الحالي" data-en="Oct 2024 - Present">أكتوبر 2024 - الحالي</div>
+      <ul>
+        <li data-ar="ترحيل كافة المعاملات المالية وإعداد ميزان المراجعة والميزانية العمومية وقائمة الدخل والتدفقات النقدية." data-en="Post all financial transactions and prepare the trial balance, balance sheet, income statement and cash flow statement.">ترحيل كافة المعاملات المالية وإعداد ميزان المراجعة والميزانية العمومية وقائمة الدخل والتدفقات النقدية.</li>
+        <li data-ar="إصدار فواتير العملاء وإعداد تقارير الأرباح والخسائر الشهرية لكل شاحنة." data-en="Issue client invoices and prepare monthly Profit & Loss summary reports per truck.">إصدار فواتير العملاء وإعداد تقارير الأرباح والخسائر الشهرية لكل شاحنة.</li>
+        <li data-ar="متابعة العهد النقدية لدى الموظفين وتحصيل المستحقات والأرصدة القائمة." data-en="Track petty cash held by employees and follow up collections and outstanding balances.">متابعة العهد النقدية لدى الموظفين وتحصيل المستحقات والأرصدة القائمة.</li>
+        <li data-ar="العمل على نظام Odoo 18 ERP ومتابعة الشاحنات ووقود الديزل في الخزانات عبر نظام GPS." data-en="Work on Odoo ERP (Odoo 18) and track trucks and diesel fuel in tanks through the GPS system.">العمل على نظام Odoo 18 ERP ومتابعة الشاحنات ووقود الديزل في الخزانات عبر نظام GPS.</li>
+        <li data-ar="متابعة لوجستيات الرحلات المحلية والدولية وإدارة ديون ومخالفات السائقين عبر لوحة تحكم Excel." data-en="Follow up logistics for international and local trips; maintain and track driver debts and fines through an Excel dashboard.">متابعة لوجستيات الرحلات المحلية والدولية وإدارة ديون ومخالفات السائقين عبر لوحة تحكم Excel.</li>
+      </ul>
     </div>
 
-    <footer>
-        <p>© 2026 أحمد محمد - جميع الحقوق محفوظة</p>
-    </footer>
+    <div class="exp-item">
+      <div class="exp-title" data-ar="محاسب مساعد | ROADCO Transport LLC (ورشة مصفح) - أبوظبي" data-en="Assistant Accountant | ROADCO Transport LLC (Mussafah Workshop) - Abu Dhabi">محاسب مساعد | ROADCO Transport LLC (ورشة مصفح) - أبوظبي</div>
+      <div class="exp-meta" data-ar="نوفمبر 2022 - أكتوبر 2024" data-en="Nov 2022 - Oct 2024">نوفمبر 2022 - أكتوبر 2024</div>
+      <ul>
+        <li data-ar="تسجيل القيود اليومية (المدين والدائن) ودعم إقفال الحسابات الشهرية." data-en="Recorded daily financial transactions, posted debits and credits and supported month-end closing.">تسجيل القيود اليومية (المدين والدائن) ودعم إقفال الحسابات الشهرية.</li>
+        <li data-ar="إعداد فواتير العملاء وتقارير الأرباح والخسائر الشهرية للشاحنات." data-en="Prepared invoices for clients and monthly truck P&L summary reports.">إعداد فواتير العملاء وتقارير الأرباح والخسائر الشهرية للشاحنات.</li>
+        <li data-ar="متابعة العهد النقدية ودعم مراقبة الوقود عبر GPS ومتابعة حركة الرحلات." data-en="Tracked petty cash and supported GPS and diesel fuel monitoring and trip logistics follow-up.">متابعة العهد النقدية ودعم مراقبة الوقود عبر GPS ومتابعة حركة الرحلات.</li>
+      </ul>
+    </div>
 
-    <script>
-        // --------------------------------------------------------------
-        // البيانات الكاملة (عربي - إنجليزي) مع التحديثات الجديدة
-        // --------------------------------------------------------------
-        const data = {
-            ar: {
-                name: "أحمد محمد ماهر منير سعد الدين علي",
-                title: "محاسب",
-                secPersonal: "🆔 البيانات الشخصية والاتصال",
-                lblEmail: "البريد الإلكتروني",
-                lblEmail2: "البريد البديل",
-                lblPhone: "الهاتف",
-                lblPhone2: "الهاتف البديل",
-                lblBirth: "تاريخ الميلاد",
-                secProfile: "👤 الملخص المهني",
-                txtProfile: "محاسب متمرس بخبرة تزيد عن 5 سنوات في المجال المالي والمحاسبي، متخصص في إدارة الحسابات المدينة والدائنة، إعداد التسويات البنكية والجرد الشهري، وإدارة عقود الإيجار بجميع أنواعها. أمتلك خبرة قوية في التعامل مع أنظمة ERP المتقدمة مثل Odoo وبرامج إدارة العقارات، والقدرة على العمل تحت ضغط وتحقيق المواعيد النهائية بدقة وكفاءة.",
-                secExperience: "💼 الخبرة العملية",
-                job1Title: "محاسب عام",
-                job1Date: "نوفمبر 2022 - الحالي",
-                job1Details: [
-                    "ترحيل المعاملات المالية إلى الميزانية العمومية وميزان المراجعة وقائمة التدفقات النقدية وقائمة الدخل.",
-                    "إصدار الفواتير للعملاء ومتابعة الحسابات المدينة.",
-                    "إعداد تقارير الأرباح والخسائر الشاملة للشاحنات شهرياً وتتبع حركة الوقود والديزل ونظام GPS.",
-                    "العمل على نظام Odoo 16 ERP المتقدم لإدارة العمليات المالية واللوجستية."
-                ],
-                job2Title: "محاسب",
-                job2Date: "يناير 2019 - سبتمبر 2022",
-                job2Details: [
-                    "إدارة جميع الحسابات من مدين ودائن بشكل كامل.",
-                    "عمل كشف تسويات بنكية وجرد شهري للمخزون والأصول.",
-                    "إدارة عقود الإيجار بجميع أنواعها (سكني، تجاري، صناعي) ومتابعة تحصيل الإيجارات.",
-                    "مراقبة وتعويض صندوق النقدية الاحتياطي (Petty Cash) وإيداع رواتب العمال عبر نظام حماية الأجور (WPS).",
-                    "العمل على برنامج Falcon Pro المخصص لإدارة العقارات والمجمعات."
-                ],
-                secEducation: "🎓 التعليم والأكاديميا",
-                eduTitle: "بكالوريوس في المحاسبة",
-                eduSchool: "المعهد العالي للإدارة والحاسب الآلي - كلية التجارة",
-                eduDate: "سنة التخرج: 2018",
-                eduGrade: "التقدير العام: جيد جداً (82%)",
-                secCourses: "📜 الكورسات والشهادات المهنية",
-                c1Title: "الشهادة الدولية في التقارير المالية (ACCA)",
-                c2Title: "إدارة الأعمال المالية والمحاسبة (IBMI)",
-                secSkills: "⚡ المهارات الشخصية والمهنية",
-                skills: ["محاسبة مالية", "إدارة نقدية", "تسويات بنكية", "جرد المخزون", "عقود الإيجار", "Odoo ERP", "Falcon Pro", "Excel متقدم", "نظام WPS", "إعداد القوائم المالية"]
-            },
-            en: {
-                name: "Ahmed Mohamed Maher Monir",
-                title: "Accountant",
-                secPersonal: "🆔 Personal & Contact Info",
-                lblEmail: "Email",
-                lblEmail2: "Alternative Email",
-                lblPhone: "Phone",
-                lblPhone2: "Alt. Phone",
-                lblBirth: "Date of Birth",
-                secProfile: "👤 Professional Summary",
-                txtProfile: "An experienced accountant with over 5 years of expertise in financial and accounting operations, specializing in managing accounts receivable/payable, preparing bank reconciliations and monthly inventory, and handling all types of lease contracts. Proficient in advanced ERP systems like Odoo and real estate management software, with a strong ability to work under pressure and meet tight deadlines with accuracy and efficiency.",
-                secExperience: "💼 Work Experience",
-                job1Title: "General Accountant",
-                job1Date: "November 2022 - Present",
-                job1Details: [
-                    "Posting financial transactions to balance sheet, trial balance, cash flow statement, and income statement.",
-                    "Issuing invoices to clients and following up on accounts receivable.",
-                    "Preparing comprehensive monthly profit & loss reports for trucks and tracking fuel/diesel consumption using GPS systems.",
-                    "Working on the advanced Odoo 16 ERP system for financial and logistical operations."
-                ],
-                job2Title: "Accountant",
-                job2Date: "January 2019 - September 2022",
-                job2Details: [
-                    "Full management of all accounts (debit and credit) and general ledger entries.",
-                    "Preparing monthly bank reconciliations and physical inventory count.",
-                    "Managing all types of lease contracts (residential, commercial, industrial) and following up on rent collections.",
-                    "Monitoring and replenishing the petty cash fund and processing workers' salaries via the WPS system.",
-                    "Working on Falcon Pro software specialized in real estate and compound management."
-                ],
-                secEducation: "🎓 Education",
-                eduTitle: "Bachelor's Degree in Accounting",
-                eduSchool: "Higher Institute of Management & Computers - Faculty of Commerce",
-                eduDate: "Graduation Year: 2018",
-                eduGrade: "Overall Grade: Very Good (82%)",
-                secCourses: "📜 Professional Certificates",
-                c1Title: "International Certificate in Financial Reporting (ACCA)",
-                c2Title: "Business Finance & Accounting Management (IBMI)",
-                secSkills: "⚡ Professional Skills",
-                skills: ["Financial Accounting", "Cash Management", "Bank Reconciliation", "Inventory Counting", "Lease Contracts", "Odoo ERP", "Falcon Pro", "Advanced Excel", "WPS System", "Financial Reporting"]
-            }
-        };
+    <div class="exp-item">
+      <div class="exp-title" data-ar="محاسب | شركة خط الإمارات الدولية لإدارة العقارات - أبوظبي" data-en="Accountant | Emirates Line International Real Estate Management - Abu Dhabi">محاسب | شركة خط الإمارات الدولية لإدارة العقارات - أبوظبي</div>
+      <div class="exp-meta" data-ar="يونيو 2021 - سبتمبر 2022" data-en="Jun 2021 - Sep 2022">يونيو 2021 - سبتمبر 2022</div>
+      <ul>
+        <li data-ar="إدارة كافة المعاملات المالية والقيود المحاسبية وإعداد القوائم المالية." data-en="Managed all financial transactions, posted debits and credits, recorded transactions and produced financial statements.">إدارة كافة المعاملات المالية والقيود المحاسبية وإعداد القوائم المالية.</li>
+        <li data-ar="مراقبة وتعويض صندوق النقدية (Petty Cash) وإعداد التقرير الشهري له." data-en="Monitored and replenished the petty cash fund and prepared a monthly petty cash summary report.">مراقبة وتعويض صندوق النقدية (Petty Cash) وإعداد التقرير الشهري له.</li>
+        <li data-ar="متابعة التحصيل من العملاء وإيداع رواتب الموظفين والعمال عبر نظام حماية الأجور (WPS)." data-en="Followed up collections with clients and deposited employee and worker salaries through the Wage Protection System (WPS) at the exchange.">متابعة التحصيل من العملاء وإيداع رواتب الموظفين والعمال عبر نظام حماية الأجور (WPS).</li>
+        <li data-ar="العمل على برنامج Falcon Pro العقاري والمساهمة في تحسين أداء الأعمال وزيادة الإيرادات بنسبة 38% مقارنة بالعام السابق." data-en="Worked on Falcon Pro real estate software; contributed to improving business performance by 38% and increasing revenue compared to the previous financial year.">العمل على برنامج Falcon Pro العقاري والمساهمة في تحسين أداء الأعمال وزيادة الإيرادات بنسبة 38% مقارنة بالعام السابق.</li>
+      </ul>
+    </div>
 
-        // المتغير العام لتحديد اللغة الحالية
-        let currentLang = 'ar';
+    <div class="exp-item">
+      <div class="exp-title" data-ar="كاتب حسابات | شركة خط الإمارات الدولية لإدارة العقارات - أبوظبي" data-en="Accounting Clerk | Emirates Line International Real Estate Management - Abu Dhabi">كاتب حسابات | شركة خط الإمارات الدولية لإدارة العقارات - أبوظبي</div>
+      <div class="exp-meta" data-ar="يونيو 2019 - يونيو 2021" data-en="Jun 2019 - Jun 2021">يونيو 2019 - يونيو 2021</div>
+      <ul>
+        <li data-ar="تسجيل المعاملات المالية وأرشفة نسخ الفواتير ودعم إدارة صندوق النقدية." data-en="Recorded financial transactions, scanned and filed copies of invoices and supported the petty cash fund.">تسجيل المعاملات المالية وأرشفة نسخ الفواتير ودعم إدارة صندوق النقدية.</li>
+        <li data-ar="مساعدة فريق المحاسبة في متابعة التحصيلات والمهام المحاسبية اليومية." data-en="Assisted the accounting team with collections follow-up and daily accounting tasks.">مساعدة فريق المحاسبة في متابعة التحصيلات والمهام المحاسبية اليومية.</li>
+      </ul>
+    </div>
+  </section>
 
-        // دالة التبديل بين اللغات (الزر يناديها)
-        function toggleLanguage() {
-            const newLang = (currentLang === 'ar') ? 'en' : 'ar';
-            currentLang = newLang;
-            applyLanguage(newLang);
-        }
+  <section class="card">
+    <h2 data-ar="📊 المشاريع والتكريم" data-en="📊 Projects & Honors">📊 المشاريع والتكريم</h2>
+    <ul>
+      <li data-ar="نظام متابعة ديون ومخالفات السائقين (Excel): تصميم ملف Excel متكامل يضم لوحة ملخص الديون وصفحة ملخص السائقين لعرض وطباعة مديونية أي سائق بنقرة واحدة." data-en="Driver Debts and Fines Tracker (Excel): Built an Excel workbook with a Debt Summary dashboard and a Drivers Summary sheet linked to it, so any driver's debts can be displayed and printed with one click.">نظام متابعة ديون ومخالفات السائقين (Excel): تصميم ملف Excel متكامل يضم لوحة ملخص الديون وصفحة ملخص السائقين لعرض وطباعة مديونية أي سائق بنقرة واحدة.</li>
+      <li data-ar="شهادة تقدير من شركة خط الإمارات الدولية لإدارة العقارات (07/2021) للمساهمة الإيجابية في مبادرة تطوير الأداء وجودة العمل." data-en="Certificate of Appreciation from Emirates Line International Real Estate Management (07/2021) for positive contribution and cooperation in the initiative to improve the institution's performance and work quality.">شهادة تقدير من شركة خط الإمارات الدولية لإدارة العقارات (07/2021) للمساهمة الإيجابية في مبادرة تطوير الأداء وجودة العمل.</li>
+    </ul>
+  </section>
 
-        // دالة تطبيق اللغة على كل عناصر الصفحة
-        function applyLanguage(lang) {
-            const t = data[lang];
+  <section class="card">
+    <h2 data-ar="🎓 التعليم" data-en="🎓 Education">🎓 التعليم</h2>
+    <p><strong data-ar="بكالوريوس التجارة (شعبة المحاسبة)" data-en="Bachelor's degree in Commerce (Accounting)">بكالوريوس التجارة (شعبة المحاسبة)</strong></p>
+    <p data-ar="المعهد العالي للإدارة والحاسب الآلي - مصر | التخرج: 2018 | التقدير: جيد جداً (81.18%)" data-en="High Institute for Management and Computer, Egypt | Graduated: 2018 | Grade: Very Good (81.18%)">المعهد العالي للإدارة والحاسب الآلي - مصر | التخرج: 2018 | التقدير: جيد جداً (81.18%)</p>
+  </section>
 
-            // تغيير اتجاه الصفحة (RTL / LTR)
-            const htmlTag = document.documentElement;
-            if (lang === 'ar') {
-                htmlTag.setAttribute('dir', 'rtl');
-                htmlTag.setAttribute('lang', 'ar');
-                document.querySelector('.lang-btn').textContent = 'English';
-            } else {
-                htmlTag.setAttribute('dir', 'ltr');
-                htmlTag.setAttribute('lang', 'en');
-                document.querySelector('.lang-btn').textContent = 'العربية';
-            }
+  <section class="card">
+    <h2 data-ar="📜 الشهادات المهنية والدورات" data-en="📜 Certifications & Courses">📜 الشهادات المهنية والدورات</h2>
+    <ul>
+      <li data-ar="محلل النمذجة المالية والتقييم (FMVA) - معهد التمويل المؤسسي (CFI) | 08/2026" data-en="Financial Modeling & Valuation Analyst (FMVA), Corporate Finance Institute (CFI) | 08/2026">محلل النمذجة المالية والتقييم (FMVA) - معهد التمويل المؤسسي (CFI) | 08/2026</li>
+      <li data-ar="أخصائي التخطيط والتحليل المالي (FPAP) - معهد التمويل المؤسسي (CFI) | 07/2026" data-en="Financial Planning & Analysis Professional (FPAP), Corporate Finance Institute (CFI) | 07/2026">أخصائي التخطيط والتحليل المالي (FPAP) - معهد التمويل المؤسسي (CFI) | 07/2026</li>
+      <li data-ar="شهادة Odoo 19 الوظيفية المعتمدة - شركة Odoo S.A. | 06/2026" data-en="Odoo 19 Functional Certification, Odoo S.A. | 06/2026">شهادة Odoo 19 الوظيفية المعتمدة - شركة Odoo S.A. | 06/2026</li>
+      <li data-ar="الشهادة الدولية في التقارير المالية (IFRS) - جمعية المحاسبين القانونيين المعتمدين (ACCA) | 10/2023" data-en="Certificate in International Financial Reporting (IFRS), ACCA | 10/2023">الشهادة الدولية في التقارير المالية (IFRS) - جمعية المحاسبين القانونيين المعتمدين (ACCA) | 10/2023</li>
+      <li data-ar="دورات متخصصة: مهارات Excel للمحترفين (CFI - 08/2026)، أساسيات تحليل البيانات في Excel (CFI - 10/2023)، والمالية والمحاسبة (IBMI - 06/2022)." data-en="Courses: Excel Skills for Professionals Specialization (CFI, 08/2026), Fundamentals of Data Analysis in Excel (CFI, 10/2023), Finance and Accounting (IBMI, 06/2022).">دورات متخصصة: مهارات Excel للمحترفين (CFI - 08/2026)، أساسيات تحليل البيانات في Excel (CFI - 10/2023)، والمالية والمحاسبة (IBMI - 06/2022).</li>
+    </ul>
+  </section>
 
-            // تحديث النصوص باستخدام المعرفات (IDs)
-            document.getElementById('name').textContent = t.name;
-            document.getElementById('title').textContent = t.title;
+  <section class="card">
+    <h2 data-ar="⚡ المهارات واللغات" data-en="⚡ Skills & Languages">⚡ المهارات واللغات</h2>
+    <p><strong data-ar="المهارات المهنية والتقنية:" data-en="Hard Skills:">المهارات المهنية والتقنية:</strong></p>
+    <div class="tags">
+      <span class="tag" data-ar="التقارير المالية (IFRS)" data-en="Financial Reporting (IFRS)">التقارير المالية (IFRS)</span>
+      <span class="tag" data-ar="النمذجة والتقييم المالي" data-en="Financial Modeling & Valuation">النمذجة والتقييم المالي</span>
+      <span class="tag" data-ar="التخطيط والتحليل المالي (FP&A)" data-en="Financial Planning & Analysis (FP&A)">التخطيط والتحليل المالي (FP&A)</span>
+      <span class="tag" data-ar="Excel المتقدم وتحليل البيانات" data-en="Advanced Excel & Data Analysis">Excel المتقدم وتحليل البيانات</span>
+      <span class="tag">Odoo 17 / 18 / 19 ERP</span>
+      <span class="tag">Falcon Pro</span>
+      <span class="tag" data-ar="العهد النقدية والتحصيل ورواتب WPS" data-en="Petty Cash, Collections & WPS">العهد النقدية والتحصيل ورواتب WPS</span>
+    </div>
+    <p style="margin-top:14px;"><strong data-ar="المهارات الشخصية:" data-en="Soft Skills:">المهارات الشخصية:</strong></p>
+    <div class="tags">
+      <span class="tag soft" data-ar="الدقة وتحمل المسؤولية" data-en="Responsible & Accurate">الدقة وتحمل المسؤولية</span>
+      <span class="tag soft" data-ar="التواصل وخدمة العملاء" data-en="Communication & Customer Service">التواصل وخدمة العملاء</span>
+      <span class="tag soft" data-ar="التفاوض والإشراف والتفويض" data-en="Negotiation, Supervision & Delegation">التفاوض والإشراف والتفويض</span>
+      <span class="tag soft" data-ar="العمل تحت الضغط والالتزام بالمواعيد" data-en="Working Under Pressure & Deadlines">العمل تحت الضغط والالتزام بالمواعيد</span>
+      <span class="tag soft" data-ar="العمل الجماعي وبناء العلاقات" data-en="Teamwork & Relationship Building">العمل الجماعي وبناء العلاقات</span>
+      <span class="tag soft" data-ar="التفكير الاستراتيجي والتحليلي" data-en="Strategic Thinking & Analysis">التفكير الاستراتيجي والتحليلي</span>
+    </div>
+    <p style="margin-top:14px;"><strong data-ar="اللغات: " data-en="Languages: ">اللغات: </strong><span data-ar="العربية (اللغة الأم - ممتاز) | الإنجليزية (جيد جداً تحدثاً وكتابة)" data-en="Arabic (Native - Excellent) | English (Very Good - Oral & Written)">العربية (اللغة الأم - ممتاز) | الإنجليزية (جيد جداً تحدثاً وكتابة)</span></p>
+  </section>
+</div>
 
-            document.getElementById('sec-personal').textContent = t.secPersonal;
-            document.getElementById('lbl-email').textContent = t.lblEmail;
-            document.getElementById('lbl-email2').textContent = t.lblEmail2;
-            document.getElementById('lbl-phone').textContent = t.lblPhone;
-            document.getElementById('lbl-phone2').textContent = t.lblPhone2;
-            document.getElementById('lbl-birth').textContent = t.lblBirth;
+<footer data-ar="© 2026 أحمد محمد ماهر - جميع الحقوق محفوظة" data-en="© 2026 Ahmed Mohamed Maher - All Rights Reserved">
+  © 2026 أحمد محمد ماهر - جميع الحقوق محفوظة
+</footer>
 
-            document.getElementById('sec-profile').textContent = t.secProfile;
-            document.getElementById('txt-profile').textContent = t.txtProfile;
-
-            document.getElementById('sec-experience').textContent = t.secExperience;
-            document.getElementById('job1-title').textContent = t.job1Title;
-            document.getElementById('job1-date').textContent = t.job1Date;
-            document.getElementById('job2-title').textContent = t.job2Title;
-            document.getElementById('job2-date').textContent = t.job2Date;
-
-            // تحديث قوائم الخبرات (ul > li)
-            const job1List = document.getElementById('job1-details');
-            job1List.innerHTML = t.job1Details.map(item => `<li>${item}</li>`).join('');
-
-            const job2List = document.getElementById('job2-details');
-            job2List.innerHTML = t.job2Details.map(item => `<li>${item}</li>`).join('');
-
-            document.getElementById('sec-education').textContent = t.secEducation;
-            document.getElementById('edu-title').textContent = t.eduTitle;
-            document.getElementById('edu-school').textContent = t.eduSchool;
-            document.getElementById('edu-date').textContent = t.eduDate;
-            document.getElementById('edu-grade').innerHTML = `<strong>${t.eduGrade.split(':')[0]}:</strong> ${t.eduGrade.split(':')[1] || t.eduGrade}`;
-
-            document.getElementById('sec-courses').textContent = t.secCourses;
-            document.getElementById('c1-title').textContent = t.c1Title;
-            document.getElementById('c2-title').textContent = t.c2Title;
-
-            document.getElementById('sec-skills').textContent = t.secSkills;
-
-            // تحديث المهارات (شبكة الـ Tags)
-            const skillsContainer = document.getElementById('skills-container');
-            skillsContainer.innerHTML = t.skills.map(skill => `<span class="tag">${skill}</span>`).join('');
-
-            // تحديث النص الثابت في الفوتر (اختياري)
-            document.querySelector('footer p').textContent = (lang === 'ar') 
-                ? '© 2026 أحمد محمد - جميع الحقوق محفوظة' 
-                : '© 2026 Ahmed Mohamed - All Rights Reserved';
-        }
-
-        // تطبيق اللغة العربية عند تحميل الصفحة لأول مرة
-        document.addEventListener('DOMContentLoaded', function() {
-            applyLanguage('ar');
-        });
-    </script>
-
+<script>
+  let currentLang = 'ar';
+  function toggleLang() {
+    currentLang = currentLang === 'ar' ? 'en' : 'ar';
+    document.documentElement.lang = currentLang;
+    document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+    document.getElementById('langBtn').textContent = currentLang === 'ar' ? 'English' : 'عربي';
+    document.querySelectorAll('[data-ar]').forEach(el => {
+      el.textContent = el.getAttribute('data-' + currentLang);
+    });
+  }
+</script>
 </body>
 </html>
