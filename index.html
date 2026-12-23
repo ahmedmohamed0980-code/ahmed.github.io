@@ -7,7 +7,7 @@
 <meta name="description" content="أحمد محمد ماهر منير، محاسب في أبوظبي بخبرة أكثر من 7 سنوات: IFRS وFMVA وFPAP وOdoo وExcel. Accountant in Abu Dhabi with 7+ years of UAE experience.">
 <meta property="og:title" content="Ahmed Mohamed Maher | Accountant">
 <meta property="og:description" content="Cost Accounting | Financial Reporting | Operational Control. IFRS, FMVA, FPAP, Odoo 19.">
-<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image" content="https://ahmedmohamedmaher.com/assets/og.jpg">
 <meta name="theme-color" content="#0a2f57">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230a2f57'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23d6b365'%3EAM%3C/text%3E%3C/svg%3E">
 <style>
@@ -224,6 +224,9 @@ html[lang="en"] .v-head h2{font-weight:600}
   .band{background:#fff;color:#000;border-top:1px solid #000}
   .band-contact a{color:#000}
 }
+#v-open,#v-pdf{display:none!important}
+.thumb img,.v-stage img{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+@media print{.cert-grid,dialog{display:none!important}}
 </style>
 </head>
 <body>
@@ -232,7 +235,7 @@ html[lang="en"] .v-head h2{font-weight:600}
   <img class="hero-art" src="assets/hero-art.webp" alt="" width="643" height="1890">
   <div class="wrap hero-grid">
     <div class="identity">
-      <img class="portrait" src="assets/profile.jpg" alt="" width="140" height="140">
+      <img class="portrait" src="assets/profile.jpg" alt="" onerror="this.remove()" width="140" height="140">
       <h1><span class="ar">أحمد محمد ماهر منير</span><span class="en">Ahmed Mohamed Maher Monir</span></h1>
       <p class="role-line"><span class="ar">محاسب في أبوظبي، أكثر من 7 سنوات خبرة في الإمارات</span><span class="en">Accountant in Abu Dhabi, 7+ years of UAE experience</span></p>
       <p class="focus"><span class="ar">المحاسبة التحليلية للتكاليف | التقارير المالية | الرقابة التشغيلية</span><span class="en">Cost Accounting | Financial Reporting | Operational Control</span></p>
@@ -274,7 +277,6 @@ html[lang="en"] .v-head h2{font-weight:600}
           <span class="l-dur"><span class="ar">7+ سنوات</span><span class="en">7+ years</span></span>
         </li>
       </ol>
-      <button class="link-btn" type="button" data-open="experience-letter"><span class="ar">عرض الخطاب الرسمي</span><span class="en">View the official letter</span></button>
     </aside>
   </div>
 </header>
@@ -303,7 +305,6 @@ html[lang="en"] .v-head h2{font-weight:600}
       <dl class="facts">
         <div><dt><span class="ar">الموقع</span><span class="en">Location</span></dt><dd><span class="ar">أبوظبي، الإمارات العربية المتحدة</span><span class="en">Abu Dhabi, UAE</span></dd></div>
         <div><dt><span class="ar">الجنسية</span><span class="en">Nationality</span></dt><dd><span class="ar">مصري</span><span class="en">Egyptian</span></dd></div>
-        <div><dt><span class="ar">تاريخ الميلاد</span><span class="en">Date of birth</span></dt><dd><span class="ar">1 أبريل 1997</span><span class="en">1 April 1997</span></dd></div>
         <div><dt><span class="ar">رخصة القيادة</span><span class="en">Driving license</span></dt><dd><span class="ar">الإمارات ومصر</span><span class="en">UAE and Egypt</span></dd></div>
         <div><dt><span class="ar">الهاتف</span><span class="en">Phone</span></dt><dd dir="ltr">+971 54 543 3502</dd></div>
         <div><dt><span class="ar">هاتف إضافي</span><span class="en">Second phone</span></dt><dd dir="ltr">+20 111 225 8114</dd></div>
@@ -383,7 +384,7 @@ html[lang="en"] .v-head h2{font-weight:600}
   <section id="certificates" class="sec">
     <div class="wrap">
       <h2 class="sec-title"><span class="ar">الشهادات والوثائق</span><span class="en">Certificates and documents</span></h2>
-      <p class="sec-note"><span class="ar">اضغط على أي وثيقة لعرضها بالحجم الكامل وتحميل نسخة PDF منها.</span><span class="en">Select any document to view it in full size and download the PDF.</span></p>
+      <p class="sec-note"><span class="ar">اضغط على أي وثيقة لعرضها بالحجم الكامل .</span><span class="en">Select any document to view it in full size.</span></p>
 
       <div class="filters" role="group" aria-label="Filter">
         <button type="button" class="on" data-filter="all" aria-pressed="true"><span class="ar">الكل</span><span class="en">All</span></button>
@@ -433,6 +434,13 @@ html[lang="en"] .v-head h2{font-weight:600}
   <span class="note"><span class="ar">4.5 ساعة معتمدة (CPE)</span><span class="en">4.5 CPE credits</span></span>
 </a>
 
+<a class="cert" href="certs/full/excel-sp-1.jpg" data-id="excel-sp" data-cat="course">
+  <span class="thumb"><img src="certs/thumb/excel-sp-1.jpg" alt=""></span>
+  <span class="cert-title"><span class="ar">تخصص مهارات Excel للمحترفين</span><span class="en">Excel Skills for Professionals Specialization</span></span>
+  <span class="cert-org"><span class="ar">معهد التمويل المؤسسي (CFI)</span><span class="en">Corporate Finance Institute (CFI)</span></span>
+  <span class="cert-meta"><span class="date"><span class="ar">1 أغسطس 2026</span><span class="en">1 Aug 2026</span></span><span class="ref" dir="ltr">190355651</span></span>
+</a>
+
 <a class="cert" href="certs/full/coursera-1.jpg" data-id="coursera" data-cat="course">
   <span class="thumb"><img src="certs/thumb/coursera-1.jpg" alt=""></span>
   <span class="cert-title"><span class="ar">إنشاء قائمة مالية باستخدام Microsoft Excel</span><span class="en">Create a Financial Statement using Microsoft Excel</span></span>
@@ -449,14 +457,6 @@ html[lang="en"] .v-head h2{font-weight:600}
   
 </a>
 
-<a class="cert" href="certs/full/experience-letter-1.jpg" data-id="experience-letter" data-cat="records">
-  <span class="thumb"><img src="certs/thumb/experience-letter-1.jpg" alt=""></span>
-  <span class="cert-title"><span class="ar">خطاب خبرة من وزارة الموارد البشرية والتوطين</span><span class="en">Experience letter, Ministry of Human Resources and Emiratisation</span></span>
-  <span class="cert-org"><span class="ar">وزارة الموارد البشرية والتوطين، الإمارات</span><span class="en">Ministry of Human Resources and Emiratisation, UAE</span></span>
-  <span class="cert-meta"><span class="date"><span class="ar">29 يونيو 2026</span><span class="en">29 Jun 2026</span></span><span class="ref" dir="ltr">RP245955290AE</span></span>
-  <span class="note"><span class="ar">تم إخفاء رقم جواز السفر</span><span class="en">Passport number hidden</span></span>
-</a>
-
 <a class="cert" href="certs/full/appreciation-1.jpg" data-id="appreciation" data-cat="records">
   <span class="thumb"><img src="certs/thumb/appreciation-1.jpg" alt=""></span>
   <span class="cert-title"><span class="ar">شهادة شكر وتقدير</span><span class="en">Certificate of Appreciation</span></span>
@@ -466,7 +466,7 @@ html[lang="en"] .v-head h2{font-weight:600}
 </a>
       </div>
 
-      <p class="more-courses"><span class="ar">دورات أخرى، والشهادات متاحة عند الطلب: المالية والمحاسبة، المعهد الدولي لإدارة الأعمال (06/2022)، ومهارات Excel للمحترفين، معهد التمويل المؤسسي (08/2026).</span><span class="en">Other courses, certificates available on request: Finance and Accounting, International Business Management Institute (06/2022), and Excel Skills for Professionals, Corporate Finance Institute (08/2026).</span></p>
+      <p class="more-courses"><span class="ar">دورات أخرى، والشهادات متاحة عند الطلب: المالية والمحاسبة، المعهد الدولي لإدارة الأعمال (06/2022).</span><span class="en">Other courses, certificates available on request: Finance and Accounting, International Business Management Institute (06/2022).</span></p>
     </div>
   </section>
 
@@ -542,7 +542,7 @@ html[lang="en"] .v-head h2{font-weight:600}
 <script>
 (function(){
   var root=document.documentElement;
-  var CERTS=[{"id": "fmva", "cat": "pro", "pages": 1, "pdf": true, "ar": "محلل النمذجة المالية والتقييم (FMVA)", "en": "Financial Modeling & Valuation Analyst (FMVA)", "org_ar": "معهد التمويل المؤسسي (CFI)", "org_en": "Corporate Finance Institute (CFI)", "date_ar": "2 أغسطس 2026", "date_en": "2 Aug 2026", "ref": "190406039"}, {"id": "fpap", "cat": "pro", "pages": 1, "pdf": true, "ar": "أخصائي التخطيط والتحليل المالي (FPAP)", "en": "Financial Planning & Analysis Professional (FPAP)", "org_ar": "معهد التمويل المؤسسي (CFI)", "org_en": "Corporate Finance Institute (CFI)", "date_ar": "15 يوليو 2026", "date_en": "15 Jul 2026", "ref": "188898839"}, {"id": "odoo19", "cat": "pro", "pages": 1, "pdf": true, "ar": "شهادة Odoo 19 الوظيفية", "en": "Odoo 19 Functional Certification", "org_ar": "Odoo S.A.", "org_en": "Odoo S.A.", "date_ar": "23 يونيو 2026", "date_en": "23 Jun 2026", "ref": "0001154209"}, {"id": "ifrs", "cat": "pro", "pages": 1, "pdf": true, "ar": "الشهادة الدولية في التقارير المالية (IFRS)", "en": "Certificate in International Financial Reporting (IFRS)", "org_ar": "جمعية المحاسبين القانونيين المعتمدين (ACCA)", "org_en": "ACCA", "date_ar": "24 أكتوبر 2023", "date_en": "24 Oct 2023", "ref": "1114952 / 961600"}, {"id": "cfi-excel", "cat": "course", "pages": 1, "pdf": true, "ar": "أساسيات تحليل البيانات في Excel", "en": "Fundamentals of Data Analysis in Excel", "org_ar": "معهد التمويل المؤسسي (CFI)", "org_en": "Corporate Finance Institute (CFI)", "date_ar": "12 أكتوبر 2023", "date_en": "12 Oct 2023", "ref": "18109489", "note_ar": "4.5 ساعة معتمدة (CPE)", "note_en": "4.5 CPE credits"}, {"id": "coursera", "cat": "course", "pages": 1, "pdf": true, "ar": "إنشاء قائمة مالية باستخدام Microsoft Excel", "en": "Create a Financial Statement using Microsoft Excel", "org_ar": "Coursera Project Network", "org_en": "Coursera Project Network", "date_ar": "28 أبريل 2023", "date_en": "28 Apr 2023", "ref": ""}, {"id": "degree", "cat": "records", "pages": 2, "pdf": true, "ar": "بكالوريوس التجارة (المحاسبة): شهادة مؤقتة", "en": "Bachelor of Commerce (Accounting): provisional certificate", "org_ar": "المعهد العالي للإدارة والحاسب الآلي، مصر", "org_en": "High Institute for Management and Computer, Egypt", "date_ar": "2018", "date_en": "2018", "ref": "", "pages_ar": ["الشهادة", "التصديقات"], "pages_en": ["Certificate", "Attestations"]}, {"id": "experience-letter", "cat": "records", "pages": 1, "pdf": false, "ar": "خطاب خبرة من وزارة الموارد البشرية والتوطين", "en": "Experience letter, Ministry of Human Resources and Emiratisation", "org_ar": "وزارة الموارد البشرية والتوطين، الإمارات", "org_en": "Ministry of Human Resources and Emiratisation, UAE", "date_ar": "29 يونيو 2026", "date_en": "29 Jun 2026", "ref": "RP245955290AE", "note_ar": "تم إخفاء رقم جواز السفر", "note_en": "Passport number hidden"}, {"id": "appreciation", "cat": "records", "pages": 1, "pdf": true, "ar": "شهادة شكر وتقدير", "en": "Certificate of Appreciation", "org_ar": "خط الإمارات الدولية لإدارة العقارات", "org_en": "Emirates Line International Real Estate Management", "date_ar": "7 يوليو 2021", "date_en": "7 Jul 2021", "ref": ""}];
+  var CERTS=[{"id": "fmva", "cat": "pro", "pages": 1, "pdf": false, "ar": "محلل النمذجة المالية والتقييم (FMVA)", "en": "Financial Modeling & Valuation Analyst (FMVA)", "org_ar": "معهد التمويل المؤسسي (CFI)", "org_en": "Corporate Finance Institute (CFI)", "date_ar": "2 أغسطس 2026", "date_en": "2 Aug 2026", "ref": "190406039"}, {"id": "fpap", "cat": "pro", "pages": 1, "pdf": false, "ar": "أخصائي التخطيط والتحليل المالي (FPAP)", "en": "Financial Planning & Analysis Professional (FPAP)", "org_ar": "معهد التمويل المؤسسي (CFI)", "org_en": "Corporate Finance Institute (CFI)", "date_ar": "15 يوليو 2026", "date_en": "15 Jul 2026", "ref": "188898839"}, {"id": "odoo19", "cat": "pro", "pages": 1, "pdf": false, "ar": "شهادة Odoo 19 الوظيفية", "en": "Odoo 19 Functional Certification", "org_ar": "Odoo S.A.", "org_en": "Odoo S.A.", "date_ar": "23 يونيو 2026", "date_en": "23 Jun 2026", "ref": "0001154209"}, {"id": "ifrs", "cat": "pro", "pages": 1, "pdf": false, "ar": "الشهادة الدولية في التقارير المالية (IFRS)", "en": "Certificate in International Financial Reporting (IFRS)", "org_ar": "جمعية المحاسبين القانونيين المعتمدين (ACCA)", "org_en": "ACCA", "date_ar": "24 أكتوبر 2023", "date_en": "24 Oct 2023", "ref": "1114952 / 961600"}, {"id": "cfi-excel", "cat": "course", "pages": 1, "pdf": false, "ar": "أساسيات تحليل البيانات في Excel", "en": "Fundamentals of Data Analysis in Excel", "org_ar": "معهد التمويل المؤسسي (CFI)", "org_en": "Corporate Finance Institute (CFI)", "date_ar": "12 أكتوبر 2023", "date_en": "12 Oct 2023", "ref": "18109489", "note_ar": "4.5 ساعة معتمدة (CPE)", "note_en": "4.5 CPE credits"}, {"id": "excel-sp", "cat": "course", "pages": 1, "pdf": false, "ar": "تخصص مهارات Excel للمحترفين", "en": "Excel Skills for Professionals Specialization", "org_ar": "معهد التمويل المؤسسي (CFI)", "org_en": "Corporate Finance Institute (CFI)", "date_ar": "1 أغسطس 2026", "date_en": "1 Aug 2026", "ref": "190355651", "note_ar": "4.5 ساعة معتمدة (CPE)", "note_en": "4.5 CPE credits"}, {"id": "coursera", "cat": "course", "pages": 1, "pdf": false, "ar": "إنشاء قائمة مالية باستخدام Microsoft Excel", "en": "Create a Financial Statement using Microsoft Excel", "org_ar": "Coursera Project Network", "org_en": "Coursera Project Network", "date_ar": "28 أبريل 2023", "date_en": "28 Apr 2023", "ref": ""}, {"id": "degree", "cat": "records", "pages": 1, "pdf": false, "ar": "بكالوريوس التجارة (المحاسبة): شهادة مؤقتة", "en": "Bachelor of Commerce (Accounting): provisional certificate", "org_ar": "المعهد العالي للإدارة والحاسب الآلي، مصر", "org_en": "High Institute for Management and Computer, Egypt", "date_ar": "2018", "date_en": "2018", "ref": ""}, {"id": "appreciation", "cat": "records", "pages": 1, "pdf": false, "ar": "شهادة شكر وتقدير", "en": "Certificate of Appreciation", "org_ar": "خط الإمارات الدولية لإدارة العقارات", "org_en": "Emirates Line International Real Estate Management", "date_ar": "7 يوليو 2021", "date_en": "7 Jul 2021", "ref": ""}];
   var UI={
     ar:{title:"أحمد محمد ماهر | محاسب",close:"إغلاق",prev:"السابق",next:"التالي",pdf:"تحميل PDF",open:"فتح الصورة بالحجم الكامل",page:"الصفحة"},
     en:{title:"Ahmed Mohamed Maher | Accountant",close:"Close",prev:"Previous",next:"Next",pdf:"Download PDF",open:"Open full-size image",page:"Page"}
@@ -604,5 +604,6 @@ html[lang="en"] .v-head h2{font-weight:600}
   setLang(lang);
 })();
 </script>
+<script>document.addEventListener("contextmenu",function(e){if(e.target.tagName==="IMG")e.preventDefault()});document.addEventListener("dragstart",function(e){if(e.target.tagName==="IMG")e.preventDefault()});</script>
 </body>
 </html>
